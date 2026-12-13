@@ -1,7 +1,19 @@
+# Heavy raw data (exceeds GitHub 100 MB limit)
+data/
 *.csv
 *.zip
-*.parquet
-data/
-__pycache__/
-.ipynb_checkpoints/
+!artifacts/feature_importances.csv
+
+# Secrets, training logs & CatBoost temp dir
 .env
+catboost_info/
+*.log
+
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+Thumbs.db
