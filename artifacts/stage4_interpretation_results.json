@@ -9,1199 +9,1199 @@
     "th_platt": 0.21,
     "th_xgb": 0.22,
     "th_lr": 0.19999999999999998,
-    "xgb_shap_additivity_err": 2.86102294921875e-06,
-    "xgb_pred_repro_diff": 0.10259348154067993
+    "xgb_shap_additivity_err": 4.291534423828125e-06,
+    "xgb_pred_repro_diff": 0.0
   },
   "global_shap_all": [
     {
-      "feature": "aux_delay_huber",
-      "family": "Aux-регрессоры (Huber/q82)",
-      "xgb_mean_abs_shap": 0.25915494561195374,
-      "xgb_mean_shap": 0.09852678328752518,
-      "xgb_std_shap": 0.3151218593120575,
-      "lr_mean_abs_shap": 0.2731283253541175,
-      "lr_mean_shap": 0.19572634942811828,
-      "corr_val_shap": 0.9756,
-      "xgb_rank": 1,
-      "lr_rank": 1,
-      "rank_diff": 0
-    },
-    {
       "feature": "aux_delay_q82",
       "family": "Aux-регрессоры (Huber/q82)",
-      "xgb_mean_abs_shap": 0.25467589497566223,
-      "xgb_mean_shap": 0.1267654299736023,
-      "xgb_std_shap": 0.2650667726993561,
-      "lr_mean_abs_shap": 0.04131247609921104,
-      "lr_mean_shap": 0.02898990186458523,
-      "corr_val_shap": 0.8522,
+      "xgb_mean_abs_shap": 0.3726452887058258,
+      "xgb_mean_shap": 0.1906225085258484,
+      "xgb_std_shap": 0.3928031921386719,
+      "lr_mean_abs_shap": 0.1686681321694793,
+      "lr_mean_shap": 0.11273774938670295,
+      "corr_val_shap": 0.9024,
+      "xgb_rank": 1,
+      "lr_rank": 3,
+      "rank_diff": 2
+    },
+    {
+      "feature": "aux_delay_huber",
+      "family": "Aux-регрессоры (Huber/q82)",
+      "xgb_mean_abs_shap": 0.16941694915294647,
+      "xgb_mean_shap": 0.06399186700582504,
+      "xgb_std_shap": 0.22618545591831207,
+      "lr_mean_abs_shap": 0.18560755760454561,
+      "lr_mean_shap": 0.13300813684961585,
+      "corr_val_shap": 0.9836,
       "xgb_rank": 2,
-      "lr_rank": 26,
-      "rank_diff": 24
+      "lr_rank": 2,
+      "rank_diff": 0
     },
     {
       "feature": "te_DEST_HOUR",
       "family": "OOF Target Encoding",
-      "xgb_mean_abs_shap": 0.08260731399059296,
-      "xgb_mean_shap": -0.019664013758301735,
-      "xgb_std_shap": 0.09382812678813934,
-      "lr_mean_abs_shap": 0.11284493751214973,
-      "lr_mean_shap": -0.0008623613438618771,
-      "corr_val_shap": 0.9674,
+      "xgb_mean_abs_shap": 0.07363859564065933,
+      "xgb_mean_shap": -0.016979778185486794,
+      "xgb_std_shap": 0.08523475378751755,
+      "lr_mean_abs_shap": 0.10884585962703357,
+      "lr_mean_shap": -0.0008318003789196435,
+      "corr_val_shap": 0.9685,
       "xgb_rank": 3,
-      "lr_rank": 4,
-      "rank_diff": 1
+      "lr_rank": 5,
+      "rank_diff": 2
     },
     {
       "feature": "ao_roll30_dr",
       "family": "Каузальные D-1 лаги и отмены",
-      "xgb_mean_abs_shap": 0.06259061396121979,
-      "xgb_mean_shap": 0.037066832184791565,
-      "xgb_std_shap": 0.06401439756155014,
-      "lr_mean_abs_shap": 0.10906846042861634,
-      "lr_mean_shap": 0.0868814456647195,
-      "corr_val_shap": 0.9169,
+      "xgb_mean_abs_shap": 0.07022766768932343,
+      "xgb_mean_shap": 0.04156452789902687,
+      "xgb_std_shap": 0.07346188277006149,
+      "lr_mean_abs_shap": 0.1040863996864451,
+      "lr_mean_shap": 0.0829128498124605,
+      "corr_val_shap": 0.9337,
       "xgb_rank": 4,
-      "lr_rank": 5,
-      "rank_diff": 1
+      "lr_rank": 6,
+      "rank_diff": 2
     },
     {
       "feature": "AIRLINE_CODE",
       "family": "Категории (а/к, аэропорты)",
-      "xgb_mean_abs_shap": 0.05268057808279991,
-      "xgb_mean_shap": -0.0028465930372476578,
-      "xgb_std_shap": 0.06153031811118126,
-      "lr_mean_abs_shap": 0.10669242357474894,
-      "lr_mean_shap": -0.00928816740377928,
+      "xgb_mean_abs_shap": 0.054997868835926056,
+      "xgb_mean_shap": -0.0038992553018033504,
+      "xgb_std_shap": 0.06477125734090805,
+      "lr_mean_abs_shap": 0.09992834120810504,
+      "lr_mean_shap": -0.009444644608198344,
       "corr_val_shap": null,
       "xgb_rank": 5,
-      "lr_rank": 6,
-      "rank_diff": 1
-    },
-    {
-      "feature": "tfm3_air_q50",
-      "family": "Google TimesFM 3.0",
-      "xgb_mean_abs_shap": 0.044993385672569275,
-      "xgb_mean_shap": 0.03916943818330765,
-      "xgb_std_shap": 0.03653217479586601,
-      "lr_mean_abs_shap": 0.019759967482391012,
-      "lr_mean_shap": 0.017065513555497486,
-      "corr_val_shap": 0.9259,
-      "xgb_rank": 6,
-      "lr_rank": 42,
-      "rank_diff": 36
+      "lr_rank": 7,
+      "rank_diff": 2
     },
     {
       "feature": "tfm3_air_vs_roll7",
       "family": "Google TimesFM 3.0",
-      "xgb_mean_abs_shap": 0.04292679950594902,
-      "xgb_mean_shap": -0.018591729924082756,
-      "xgb_std_shap": 0.0460277684032917,
-      "lr_mean_abs_shap": 0.03032973227797505,
-      "lr_mean_shap": -0.01350384828426704,
-      "corr_val_shap": 0.9109,
-      "xgb_rank": 7,
-      "lr_rank": 31,
+      "xgb_mean_abs_shap": 0.04394586756825447,
+      "xgb_mean_shap": -0.019930830225348473,
+      "xgb_std_shap": 0.047479789704084396,
+      "lr_mean_abs_shap": 0.03426642646606529,
+      "lr_mean_shap": -0.01525660101450234,
+      "corr_val_shap": 0.9224,
+      "xgb_rank": 6,
+      "lr_rank": 30,
       "rank_diff": 24
     },
     {
       "feature": "dest_lag1_dr",
       "family": "Каузальные D-1 лаги и отмены",
-      "xgb_mean_abs_shap": 0.040635380893945694,
-      "xgb_mean_shap": 0.022525090724229813,
-      "xgb_std_shap": 0.052666425704956055,
-      "lr_mean_abs_shap": 0.05631316804686633,
-      "lr_mean_shap": 0.040226107275826754,
-      "corr_val_shap": 0.9267,
-      "xgb_rank": 8,
+      "xgb_mean_abs_shap": 0.04373103380203247,
+      "xgb_mean_shap": 0.024500571191310883,
+      "xgb_std_shap": 0.05540192127227783,
+      "lr_mean_abs_shap": 0.054763313975965795,
+      "lr_mean_shap": 0.03911900216559685,
+      "corr_val_shap": 0.9292,
+      "xgb_rank": 7,
       "lr_rank": 20,
-      "rank_diff": 12
-    },
-    {
-      "feature": "DEST",
-      "family": "Категории (а/к, аэропорты)",
-      "xgb_mean_abs_shap": 0.040282219648361206,
-      "xgb_mean_shap": 0.0011386832920834422,
-      "xgb_std_shap": 0.04755864664912224,
-      "lr_mean_abs_shap": 0.05145684751172149,
-      "lr_mean_shap": -0.001737307504368743,
-      "corr_val_shap": null,
-      "xgb_rank": 9,
-      "lr_rank": 21,
-      "rank_diff": 12
-    },
-    {
-      "feature": "te_ORIGIN_HOUR",
-      "family": "OOF Target Encoding",
-      "xgb_mean_abs_shap": 0.037238530814647675,
-      "xgb_mean_shap": -0.004542989190667868,
-      "xgb_std_shap": 0.04592422768473625,
-      "lr_mean_abs_shap": 0.05711111309174696,
-      "lr_mean_shap": -0.0002861272871871048,
-      "corr_val_shap": 0.8985,
-      "xgb_rank": 10,
-      "lr_rank": 19,
-      "rank_diff": 9
-    },
-    {
-      "feature": "te_AIRLINE_FLNUM",
-      "family": "OOF Target Encoding",
-      "xgb_mean_abs_shap": 0.035685665905475616,
-      "xgb_mean_shap": -0.0038201401475816965,
-      "xgb_std_shap": 0.042281609028577805,
-      "lr_mean_abs_shap": 0.041952225068550265,
-      "lr_mean_shap": 0.002611221726917021,
-      "corr_val_shap": 0.9487,
-      "xgb_rank": 11,
-      "lr_rank": 25,
-      "rank_diff": 14
+      "rank_diff": 13
     },
     {
       "feature": "ORIGIN",
       "family": "Категории (а/к, аэропорты)",
-      "xgb_mean_abs_shap": 0.029255669564008713,
-      "xgb_mean_shap": 0.0036259887274354696,
-      "xgb_std_shap": 0.0375114344060421,
-      "lr_mean_abs_shap": 0.09842029342162618,
-      "lr_mean_shap": 0.00152347160981824,
+      "xgb_mean_abs_shap": 0.04076812043786049,
+      "xgb_mean_shap": 0.004306221846491098,
+      "xgb_std_shap": 0.0512113943696022,
+      "lr_mean_abs_shap": 0.09701151105436295,
+      "lr_mean_shap": 0.0011025475547735677,
       "corr_val_shap": null,
-      "xgb_rank": 12,
-      "lr_rank": 7,
-      "rank_diff": -5
+      "xgb_rank": 8,
+      "lr_rank": 8,
+      "rank_diff": 0
+    },
+    {
+      "feature": "DEST",
+      "family": "Категории (а/к, аэропорты)",
+      "xgb_mean_abs_shap": 0.038506992161273956,
+      "xgb_mean_shap": 0.002209773752838373,
+      "xgb_std_shap": 0.047180429100990295,
+      "lr_mean_abs_shap": 0.05092619128263931,
+      "lr_mean_shap": -0.0017553549594217593,
+      "corr_val_shap": null,
+      "xgb_rank": 9,
+      "lr_rank": 22,
+      "rank_diff": 13
+    },
+    {
+      "feature": "te_AIRLINE_FLNUM",
+      "family": "OOF Target Encoding",
+      "xgb_mean_abs_shap": 0.037424761801958084,
+      "xgb_mean_shap": -0.004726221784949303,
+      "xgb_std_shap": 0.04547363519668579,
+      "lr_mean_abs_shap": 0.04143842536193501,
+      "lr_mean_shap": 0.002579241421819852,
+      "corr_val_shap": 0.9574,
+      "xgb_rank": 10,
+      "lr_rank": 25,
+      "rank_diff": 15
     },
     {
       "feature": "air_lag1_cancel",
       "family": "Каузальные D-1 лаги и отмены",
-      "xgb_mean_abs_shap": 0.027883319184184074,
-      "xgb_mean_shap": -0.0006574507569894195,
-      "xgb_std_shap": 0.036770835518836975,
-      "lr_mean_abs_shap": 0.028078784398336096,
-      "lr_mean_shap": 4.846653612339864e-05,
-      "corr_val_shap": 0.8754,
-      "xgb_rank": 13,
-      "lr_rank": 32,
-      "rank_diff": 19
-    },
-    {
-      "feature": "route_roll30_dr",
-      "family": "Каузальные D-1 лаги и отмены",
-      "xgb_mean_abs_shap": 0.027716757729649544,
-      "xgb_mean_shap": 0.012663180008530617,
-      "xgb_std_shap": 0.02781728468835354,
-      "lr_mean_abs_shap": 0.03417482568118328,
-      "lr_mean_shap": 0.02394053511292833,
-      "corr_val_shap": 0.8367,
-      "xgb_rank": 14,
-      "lr_rank": 28,
-      "rank_diff": 14
-    },
-    {
-      "feature": "us_egarch_vol",
-      "family": "Продвинутые TS (FracDiff/Haar/EGARCH)",
-      "xgb_mean_abs_shap": 0.025426117703318596,
-      "xgb_mean_shap": -0.020842602476477623,
-      "xgb_std_shap": 0.017517995089292526,
-      "lr_mean_abs_shap": 0.022002732907068452,
-      "lr_mean_shap": 0.020103954558002735,
-      "corr_val_shap": -0.7848,
-      "xgb_rank": 15,
-      "lr_rank": 41,
-      "rank_diff": 26
-    },
-    {
-      "feature": "tfm3_air_q20",
-      "family": "Google TimesFM 3.0",
-      "xgb_mean_abs_shap": 0.02405059151351452,
-      "xgb_mean_shap": 0.019390033558011055,
-      "xgb_std_shap": 0.02496839314699173,
-      "lr_mean_abs_shap": 0.023350996712692165,
-      "lr_mean_shap": 0.018822545794443955,
-      "corr_val_shap": 0.8946,
-      "xgb_rank": 16,
-      "lr_rank": 36,
-      "rank_diff": 20
-    },
-    {
-      "feature": "orig_fracdiff",
-      "family": "Продвинутые TS (FracDiff/Haar/EGARCH)",
-      "xgb_mean_abs_shap": 0.02326231449842453,
-      "xgb_mean_shap": 0.004417115356773138,
-      "xgb_std_shap": 0.030630815774202347,
-      "lr_mean_abs_shap": 0.09047762875154083,
-      "lr_mean_shap": 0.020131075093167153,
-      "corr_val_shap": 0.9335,
-      "xgb_rank": 17,
-      "lr_rank": 12,
-      "rank_diff": -5
-    },
-    {
-      "feature": "tfm3_dest_vs_roll7",
-      "family": "Google TimesFM 3.0",
-      "xgb_mean_abs_shap": 0.02263527922332287,
-      "xgb_mean_shap": -0.009746283292770386,
-      "xgb_std_shap": 0.023219192400574684,
-      "lr_mean_abs_shap": 0.05800830971306001,
-      "lr_mean_shap": -0.03462814565899737,
-      "corr_val_shap": 0.8114,
-      "xgb_rank": 18,
-      "lr_rank": 18,
-      "rank_diff": 0
-    },
-    {
-      "feature": "us_fracdiff",
-      "family": "Продвинутые TS (FracDiff/Haar/EGARCH)",
-      "xgb_mean_abs_shap": 0.021222995594143867,
-      "xgb_mean_shap": 0.009114054031670094,
-      "xgb_std_shap": 0.02264956757426262,
-      "lr_mean_abs_shap": 0.014716581198932136,
-      "lr_mean_shap": -0.00720945851529992,
-      "corr_val_shap": 0.844,
-      "xgb_rank": 19,
-      "lr_rank": 48,
-      "rank_diff": 29
-    },
-    {
-      "feature": "air_fracdiff",
-      "family": "Продвинутые TS (FracDiff/Haar/EGARCH)",
-      "xgb_mean_abs_shap": 0.02009042724967003,
-      "xgb_mean_shap": 0.0039038376417011023,
-      "xgb_std_shap": 0.02329571172595024,
-      "lr_mean_abs_shap": 0.031211554965894946,
-      "lr_mean_shap": 0.009734494181712471,
-      "corr_val_shap": 0.9393,
-      "xgb_rank": 20,
-      "lr_rank": 30,
-      "rank_diff": 10
-    },
-    {
-      "feature": "te_AIRLINE_HOUR",
-      "family": "OOF Target Encoding",
-      "xgb_mean_abs_shap": 0.019705530256032944,
-      "xgb_mean_shap": -0.0016184474807232618,
-      "xgb_std_shap": 0.02903997339308262,
-      "lr_mean_abs_shap": 0.12181524598093038,
-      "lr_mean_shap": -0.0006705740663810248,
-      "corr_val_shap": 0.7934,
-      "xgb_rank": 21,
-      "lr_rank": 3,
-      "rank_diff": -18
-    },
-    {
-      "feature": "orig_lag1_cancel",
-      "family": "Каузальные D-1 лаги и отмены",
-      "xgb_mean_abs_shap": 0.019547192379832268,
-      "xgb_mean_shap": -0.0007537666242569685,
-      "xgb_std_shap": 0.03128483518958092,
-      "lr_mean_abs_shap": 0.0192716597103336,
-      "lr_mean_shap": 1.9578369604440127e-05,
-      "corr_val_shap": 0.8969,
-      "xgb_rank": 22,
-      "lr_rank": 43,
-      "rank_diff": 21
-    },
-    {
-      "feature": "vonmises_summer_peak",
-      "family": "Календарь и сезонность",
-      "xgb_mean_abs_shap": 0.01822909712791443,
-      "xgb_mean_shap": -0.00399442994967103,
-      "xgb_std_shap": 0.022031310945749283,
-      "lr_mean_abs_shap": 0.006575262862034978,
-      "lr_mean_shap": -0.006575262862034978,
-      "corr_val_shap": 0.2181,
-      "xgb_rank": 23,
-      "lr_rank": 64,
-      "rank_diff": 41
-    },
-    {
-      "feature": "tfm3_orig_vs_roll7",
-      "family": "Google TimesFM 3.0",
-      "xgb_mean_abs_shap": 0.017084576189517975,
-      "xgb_mean_shap": -0.005896356888115406,
-      "xgb_std_shap": 0.019028030335903168,
-      "lr_mean_abs_shap": 0.0037909548185093137,
-      "lr_mean_shap": -0.0017213959730703863,
-      "corr_val_shap": 0.829,
-      "xgb_rank": 24,
-      "lr_rank": 66,
-      "rank_diff": 42
-    },
-    {
-      "feature": "us_roll7_cancel",
-      "family": "Каузальные D-1 лаги и отмены",
-      "xgb_mean_abs_shap": 0.016977345570921898,
-      "xgb_mean_shap": -0.003511190414428711,
-      "xgb_std_shap": 0.023421788588166237,
-      "lr_mean_abs_shap": 0.008626527316539505,
-      "lr_mean_shap": 0.0013509405301287965,
-      "corr_val_shap": -0.9238,
-      "xgb_rank": 25,
-      "lr_rank": 60,
-      "rank_diff": 35
-    },
-    {
-      "feature": "tfm3_orig_q50",
-      "family": "Google TimesFM 3.0",
-      "xgb_mean_abs_shap": 0.016579050570726395,
-      "xgb_mean_shap": 0.01466948539018631,
-      "xgb_std_shap": 0.015522523783147335,
-      "lr_mean_abs_shap": 0.07779345080185583,
-      "lr_mean_shap": 0.07399988869206048,
-      "corr_val_shap": 0.8779,
-      "xgb_rank": 26,
-      "lr_rank": 13,
-      "rank_diff": -13
-    },
-    {
-      "feature": "te_AIRLINE_ORIGIN",
-      "family": "OOF Target Encoding",
-      "xgb_mean_abs_shap": 0.015988612547516823,
-      "xgb_mean_shap": -0.0032094893977046013,
-      "xgb_std_shap": 0.021555520594120026,
-      "lr_mean_abs_shap": 0.09156533118136338,
-      "lr_mean_shap": 0.0047738796901660155,
-      "corr_val_shap": 0.9166,
-      "xgb_rank": 27,
-      "lr_rank": 10,
-      "rank_diff": -17
-    },
-    {
-      "feature": "orig_lag1_dr",
-      "family": "Каузальные D-1 лаги и отмены",
-      "xgb_mean_abs_shap": 0.015972387045621872,
-      "xgb_mean_shap": 0.007827583700418472,
-      "xgb_std_shap": 0.019366253167390823,
-      "lr_mean_abs_shap": 0.09639726285321937,
-      "lr_mean_shap": -0.06733172940408481,
-      "corr_val_shap": 0.8664,
-      "xgb_rank": 28,
-      "lr_rank": 8,
-      "rank_diff": -20
+      "xgb_mean_abs_shap": 0.03522685915231705,
+      "xgb_mean_shap": -0.0012035914696753025,
+      "xgb_std_shap": 0.046276628971099854,
+      "lr_mean_abs_shap": 0.027678088617727196,
+      "lr_mean_shap": 4.777489875584529e-05,
+      "corr_val_shap": 0.8638,
+      "xgb_rank": 11,
+      "lr_rank": 33,
+      "rank_diff": 22
     },
     {
       "feature": "us_roll7_dr",
       "family": "Каузальные D-1 лаги и отмены",
-      "xgb_mean_abs_shap": 0.015887603163719177,
-      "xgb_mean_shap": -0.013808703981339931,
-      "xgb_std_shap": 0.01015208475291729,
-      "lr_mean_abs_shap": 0.24308956074889734,
-      "lr_mean_shap": -0.23934116646981096,
-      "corr_val_shap": -0.6884,
-      "xgb_rank": 29,
-      "lr_rank": 2,
-      "rank_diff": -27
+      "xgb_mean_abs_shap": 0.03253212198615074,
+      "xgb_mean_shap": -0.029531637206673622,
+      "xgb_std_shap": 0.02099590376019478,
+      "lr_mean_abs_shap": 0.23830408976751646,
+      "lr_mean_shap": -0.2346294865306866,
+      "corr_val_shap": -0.7346,
+      "xgb_rank": 12,
+      "lr_rank": 1,
+      "rank_diff": -11
     },
     {
-      "feature": "arr_min_of_day",
-      "family": "Физика расписания и загрузка",
-      "xgb_mean_abs_shap": 0.014189865440130234,
-      "xgb_mean_shap": -0.0013276977697387338,
-      "xgb_std_shap": 0.01535030733793974,
-      "lr_mean_abs_shap": 0.023508539814600868,
-      "lr_mean_shap": -0.001048778767166323,
-      "corr_val_shap": 0.8916,
-      "xgb_rank": 30,
-      "lr_rank": 35,
+      "feature": "tfm3_dest_vs_roll7",
+      "family": "Google TimesFM 3.0",
+      "xgb_mean_abs_shap": 0.029450152069330215,
+      "xgb_mean_shap": -0.013467268086969852,
+      "xgb_std_shap": 0.031125865876674652,
+      "lr_mean_abs_shap": 0.05762170413120706,
+      "lr_mean_shap": -0.034397360889242716,
+      "corr_val_shap": 0.8707,
+      "xgb_rank": 13,
+      "lr_rank": 18,
       "rank_diff": 5
+    },
+    {
+      "feature": "us_egarch_vol",
+      "family": "Продвинутые TS (FracDiff/Haar/EGARCH)",
+      "xgb_mean_abs_shap": 0.028968380764126778,
+      "xgb_mean_shap": -0.02352183684706688,
+      "xgb_std_shap": 0.020305387675762177,
+      "lr_mean_abs_shap": 0.021495410179882213,
+      "lr_mean_shap": 0.019640415907384117,
+      "corr_val_shap": -0.764,
+      "xgb_rank": 14,
+      "lr_rank": 38,
+      "rank_diff": 24
+    },
+    {
+      "feature": "route_roll30_dr",
+      "family": "Каузальные D-1 лаги и отмены",
+      "xgb_mean_abs_shap": 0.027949770912528038,
+      "xgb_mean_shap": 0.013210633769631386,
+      "xgb_std_shap": 0.02824922651052475,
+      "lr_mean_abs_shap": 0.034484681801983955,
+      "lr_mean_shap": 0.024157599024510142,
+      "corr_val_shap": 0.8621,
+      "xgb_rank": 15,
+      "lr_rank": 29,
+      "rank_diff": 14
+    },
+    {
+      "feature": "orig_fracdiff",
+      "family": "Продвинутые TS (FracDiff/Haar/EGARCH)",
+      "xgb_mean_abs_shap": 0.027325930073857307,
+      "xgb_mean_shap": 0.005021934397518635,
+      "xgb_std_shap": 0.036466822028160095,
+      "lr_mean_abs_shap": 0.08902895779003493,
+      "lr_mean_shap": 0.019808748963340624,
+      "corr_val_shap": 0.9471,
+      "xgb_rank": 16,
+      "lr_rank": 11,
+      "rank_diff": -5
+    },
+    {
+      "feature": "tfm3_air_q50",
+      "family": "Google TimesFM 3.0",
+      "xgb_mean_abs_shap": 0.027311602607369423,
+      "xgb_mean_shap": 0.02443588525056839,
+      "xgb_std_shap": 0.01992221735417843,
+      "lr_mean_abs_shap": 0.012202339221334709,
+      "lr_mean_shap": 0.010538437655630622,
+      "corr_val_shap": 0.8875,
+      "xgb_rank": 17,
+      "lr_rank": 54,
+      "rank_diff": 37
+    },
+    {
+      "feature": "tfm3_air_q20",
+      "family": "Google TimesFM 3.0",
+      "xgb_mean_abs_shap": 0.025475967675447464,
+      "xgb_mean_shap": 0.020469721406698227,
+      "xgb_std_shap": 0.023242350667715073,
+      "lr_mean_abs_shap": 0.0202584085190569,
+      "lr_mean_shap": 0.016329702186341485,
+      "corr_val_shap": 0.8879,
+      "xgb_rank": 18,
+      "lr_rank": 43,
+      "rank_diff": 25
+    },
+    {
+      "feature": "tfm3_orig_vs_roll7",
+      "family": "Google TimesFM 3.0",
+      "xgb_mean_abs_shap": 0.022898666560649872,
+      "xgb_mean_shap": -0.00816119834780693,
+      "xgb_std_shap": 0.025384968146681786,
+      "lr_mean_abs_shap": 0.004817353200178963,
+      "lr_mean_shap": -0.0021874627360783543,
+      "corr_val_shap": 0.8487,
+      "xgb_rank": 19,
+      "lr_rank": 68,
+      "rank_diff": 49
+    },
+    {
+      "feature": "orig_lag1_cancel",
+      "family": "Каузальные D-1 лаги и отмены",
+      "xgb_mean_abs_shap": 0.022218134254217148,
+      "xgb_mean_shap": -0.0006581621128134429,
+      "xgb_std_shap": 0.03582068160176277,
+      "lr_mean_abs_shap": 0.01884622988705887,
+      "lr_mean_shap": 1.9146169033965244e-05,
+      "corr_val_shap": 0.9157,
+      "xgb_rank": 20,
+      "lr_rank": 46,
+      "rank_diff": 26
+    },
+    {
+      "feature": "us_roll7_cancel",
+      "family": "Каузальные D-1 лаги и отмены",
+      "xgb_mean_abs_shap": 0.021739741787314415,
+      "xgb_mean_shap": -0.005238343961536884,
+      "xgb_std_shap": 0.029505930840969086,
+      "lr_mean_abs_shap": 0.009215790140586497,
+      "lr_mean_shap": 0.001443220888457573,
+      "corr_val_shap": -0.9165,
+      "xgb_rank": 21,
+      "lr_rank": 60,
+      "rank_diff": 39
+    },
+    {
+      "feature": "air_fracdiff",
+      "family": "Продвинутые TS (FracDiff/Haar/EGARCH)",
+      "xgb_mean_abs_shap": 0.019941421225667,
+      "xgb_mean_shap": 0.0042733922600746155,
+      "xgb_std_shap": 0.02378019690513611,
+      "lr_mean_abs_shap": 0.03083014466339397,
+      "lr_mean_shap": 0.009615537071930597,
+      "corr_val_shap": 0.9357,
+      "xgb_rank": 22,
+      "lr_rank": 31,
+      "rank_diff": 9
+    },
+    {
+      "feature": "te_ORIGIN_HOUR",
+      "family": "OOF Target Encoding",
+      "xgb_mean_abs_shap": 0.01967824622988701,
+      "xgb_mean_shap": -0.0038465415127575397,
+      "xgb_std_shap": 0.028057074174284935,
+      "lr_mean_abs_shap": 0.044859883864031246,
+      "lr_mean_shap": -0.00022474849777352217,
+      "corr_val_shap": 0.7917,
+      "xgb_rank": 23,
+      "lr_rank": 23,
+      "rank_diff": 0
     },
     {
       "feature": "f_year_cos3",
       "family": "Календарь и сезонность",
-      "xgb_mean_abs_shap": 0.014102651737630367,
-      "xgb_mean_shap": 0.002176042879000306,
-      "xgb_std_shap": 0.017314447090029716,
-      "lr_mean_abs_shap": 0.03770190986218201,
-      "lr_mean_shap": 0.011259164255184905,
-      "corr_val_shap": -0.5519,
-      "xgb_rank": 31,
+      "xgb_mean_abs_shap": 0.01891893334686756,
+      "xgb_mean_shap": 0.002284832065925002,
+      "xgb_std_shap": 0.02468116767704487,
+      "lr_mean_abs_shap": 0.03786122316439053,
+      "lr_mean_shap": 0.011306741013077508,
+      "corr_val_shap": -0.5346,
+      "xgb_rank": 24,
       "lr_rank": 27,
-      "rank_diff": -4
+      "rank_diff": 3
     },
     {
-      "feature": "dest_sched_day",
+      "feature": "te_AIRLINE_ORIGIN",
+      "family": "OOF Target Encoding",
+      "xgb_mean_abs_shap": 0.017710579559206963,
+      "xgb_mean_shap": -0.003005643142387271,
+      "xgb_std_shap": 0.02359073795378208,
+      "lr_mean_abs_shap": 0.08846824694276637,
+      "lr_mean_shap": 0.0046124091056705925,
+      "corr_val_shap": 0.926,
+      "xgb_rank": 25,
+      "lr_rank": 12,
+      "rank_diff": -13
+    },
+    {
+      "feature": "vonmises_summer_peak",
+      "family": "Календарь и сезонность",
+      "xgb_mean_abs_shap": 0.016350112855434418,
+      "xgb_mean_shap": 0.002938786055892706,
+      "xgb_std_shap": 0.02009625919163227,
+      "lr_mean_abs_shap": 0.0182266534495407,
+      "lr_mean_shap": -0.0182266534495407,
+      "corr_val_shap": 0.2557,
+      "xgb_rank": 26,
+      "lr_rank": 47,
+      "rank_diff": 21
+    },
+    {
+      "feature": "arr_min_of_day",
       "family": "Физика расписания и загрузка",
-      "xgb_mean_abs_shap": 0.013799265958368778,
-      "xgb_mean_shap": 0.0017609904753044248,
-      "xgb_std_shap": 0.015260233543813229,
-      "lr_mean_abs_shap": 0.04634725267674253,
-      "lr_mean_shap": 0.005091909721836068,
-      "corr_val_shap": 0.8265,
-      "xgb_rank": 32,
-      "lr_rank": 23,
-      "rank_diff": -9
+      "xgb_mean_abs_shap": 0.015881704166531563,
+      "xgb_mean_shap": -0.0024579947348684072,
+      "xgb_std_shap": 0.017111243680119514,
+      "lr_mean_abs_shap": 0.02147011243345314,
+      "lr_mean_shap": -0.000957839075776797,
+      "corr_val_shap": 0.8269,
+      "xgb_rank": 27,
+      "lr_rank": 39,
+      "rank_diff": 12
+    },
+    {
+      "feature": "us_fracdiff",
+      "family": "Продвинутые TS (FracDiff/Haar/EGARCH)",
+      "xgb_mean_abs_shap": 0.015770703554153442,
+      "xgb_mean_shap": 0.007623440586030483,
+      "xgb_std_shap": 0.017817050218582153,
+      "lr_mean_abs_shap": 0.013835593150092685,
+      "lr_mean_shap": -0.00677787412047839,
+      "corr_val_shap": 0.5196,
+      "xgb_rank": 28,
+      "lr_rank": 52,
+      "rank_diff": 24
     },
     {
       "feature": "ao_roll7_dr",
       "family": "Каузальные D-1 лаги и отмены",
-      "xgb_mean_abs_shap": 0.01369174849241972,
-      "xgb_mean_shap": 0.004472977016121149,
-      "xgb_std_shap": 0.015505707822740078,
-      "lr_mean_abs_shap": 0.02324702906510656,
-      "lr_mean_shap": 0.01680934684626208,
-      "corr_val_shap": 0.911,
-      "xgb_rank": 33,
-      "lr_rank": 37,
-      "rank_diff": 4
+      "xgb_mean_abs_shap": 0.015247326344251633,
+      "xgb_mean_shap": 0.005922453477978706,
+      "xgb_std_shap": 0.016685009002685547,
+      "lr_mean_abs_shap": 0.027561628863234433,
+      "lr_mean_shap": 0.019929126337500533,
+      "corr_val_shap": 0.9097,
+      "xgb_rank": 29,
+      "lr_rank": 34,
+      "rank_diff": 5
     },
     {
-      "feature": "orig_cum_day_flights",
+      "feature": "te_AIRLINE_HOUR",
+      "family": "OOF Target Encoding",
+      "xgb_mean_abs_shap": 0.01380975916981697,
+      "xgb_mean_shap": -0.0011060715187340975,
+      "xgb_std_shap": 0.022183077409863472,
+      "lr_mean_abs_shap": 0.11002946612819538,
+      "lr_mean_shap": -0.0006056951732861723,
+      "corr_val_shap": 0.674,
+      "xgb_rank": 30,
+      "lr_rank": 4,
+      "rank_diff": -26
+    },
+    {
+      "feature": "dest_sched_day",
       "family": "Физика расписания и загрузка",
-      "xgb_mean_abs_shap": 0.008368969894945621,
-      "xgb_mean_shap": 0.00028444809140637517,
-      "xgb_std_shap": 0.009792839176952839,
-      "lr_mean_abs_shap": 0.007355092602214512,
-      "lr_mean_shap": 0.00023814839243992933,
-      "corr_val_shap": 0.7942,
-      "xgb_rank": 34,
-      "lr_rank": 63,
-      "rank_diff": 29
+      "xgb_mean_abs_shap": 0.013808615505695343,
+      "xgb_mean_shap": 0.0011818179627880454,
+      "xgb_std_shap": 0.015400862321257591,
+      "lr_mean_abs_shap": 0.04191008933349643,
+      "lr_mean_shap": 0.004604423757512941,
+      "corr_val_shap": 0.8269,
+      "xgb_rank": 31,
+      "lr_rank": 24,
+      "rank_diff": -7
     },
     {
-      "feature": "dow",
-      "family": "Календарь и сезонность",
-      "xgb_mean_abs_shap": 0.008075999096035957,
-      "xgb_mean_shap": 5.401790258474648e-05,
-      "xgb_std_shap": 0.010423284955322742,
-      "lr_mean_abs_shap": 0.022158869282163755,
-      "lr_mean_shap": 0.0006764360475435622,
-      "corr_val_shap": 0.4291,
-      "xgb_rank": 35,
-      "lr_rank": 39,
-      "rank_diff": 4
-    },
-    {
-      "feature": "route_roll7_dr",
+      "feature": "orig_lag1_dr",
       "family": "Каузальные D-1 лаги и отмены",
-      "xgb_mean_abs_shap": 0.008024422451853752,
-      "xgb_mean_shap": 0.0017153011867776513,
-      "xgb_std_shap": 0.008951233699917793,
-      "lr_mean_abs_shap": 0.012976084774554156,
-      "lr_mean_shap": 0.006351017313565032,
-      "corr_val_shap": 0.7741,
-      "xgb_rank": 36,
-      "lr_rank": 51,
-      "rank_diff": 15
-    },
-    {
-      "feature": "us_haar_e4",
-      "family": "Продвинутые TS (FracDiff/Haar/EGARCH)",
-      "xgb_mean_abs_shap": 0.007167175877839327,
-      "xgb_mean_shap": -0.002429395681247115,
-      "xgb_std_shap": 0.009180686436593533,
-      "lr_mean_abs_shap": 0.0031636714688061205,
-      "lr_mean_shap": 0.0004095196470068723,
-      "corr_val_shap": -0.4999,
-      "xgb_rank": 37,
-      "lr_rank": 67,
-      "rank_diff": 30
+      "xgb_mean_abs_shap": 0.012801107950508595,
+      "xgb_mean_shap": 0.006583168637007475,
+      "xgb_std_shap": 0.014984737150371075,
+      "lr_mean_abs_shap": 0.09182841753283576,
+      "lr_mean_shap": -0.06414047430310127,
+      "corr_val_shap": 0.8674,
+      "xgb_rank": 32,
+      "lr_rank": 10,
+      "rank_diff": -22
     },
     {
       "feature": "f_year_sin3",
       "family": "Календарь и сезонность",
-      "xgb_mean_abs_shap": 0.004761409014463425,
-      "xgb_mean_shap": -0.0014833271270617843,
-      "xgb_std_shap": 0.008026482537388802,
-      "lr_mean_abs_shap": 0.01634931959884586,
-      "lr_mean_shap": 0.011106361916713436,
-      "corr_val_shap": 0.3679,
-      "xgb_rank": 38,
-      "lr_rank": 47,
-      "rank_diff": 9
-    },
-    {
-      "feature": "air_roll14_dr",
-      "family": "Каузальные D-1 лаги и отмены",
-      "xgb_mean_abs_shap": 0.0044814241118729115,
-      "xgb_mean_shap": 0.004282801412045956,
-      "xgb_std_shap": 0.003094372106716037,
-      "lr_mean_abs_shap": 0.06616124157534421,
-      "lr_mean_shap": 0.0625440753600032,
-      "corr_val_shap": 0.5267,
-      "xgb_rank": 39,
-      "lr_rank": 16,
-      "rank_diff": -23
-    },
-    {
-      "feature": "DISTANCE",
-      "family": "Физика расписания и загрузка",
-      "xgb_mean_abs_shap": 0.00448106462135911,
-      "xgb_mean_shap": 0.00047112751053646207,
-      "xgb_std_shap": 0.006188318133354187,
-      "lr_mean_abs_shap": 0.02304140034151907,
-      "lr_mean_shap": 0.0012842320601215392,
-      "corr_val_shap": 0.8526,
-      "xgb_rank": 40,
-      "lr_rank": 38,
-      "rank_diff": -2
+      "xgb_mean_abs_shap": 0.009657593443989754,
+      "xgb_mean_shap": -0.00126587541308254,
+      "xgb_std_shap": 0.015823302790522575,
+      "lr_mean_abs_shap": 0.01677847328553947,
+      "lr_mean_shap": 0.011397893080043778,
+      "corr_val_shap": 0.178,
+      "xgb_rank": 33,
+      "lr_rank": 49,
+      "rank_diff": 16
     },
     {
       "feature": "air_sched_day",
       "family": "Физика расписания и загрузка",
-      "xgb_mean_abs_shap": 0.00420544296503067,
-      "xgb_mean_shap": 0.0005196607671678066,
-      "xgb_std_shap": 0.005501871462911367,
-      "lr_mean_abs_shap": 0.09239647736260437,
-      "lr_mean_shap": 0.032448683517945665,
-      "corr_val_shap": 0.458,
-      "xgb_rank": 41,
+      "xgb_mean_abs_shap": 0.00905544776469469,
+      "xgb_mean_shap": -0.001507032080553472,
+      "xgb_std_shap": 0.01247218158096075,
+      "lr_mean_abs_shap": 0.096043830164736,
+      "lr_mean_shap": 0.03372959595241216,
+      "corr_val_shap": 0.0988,
+      "xgb_rank": 34,
       "lr_rank": 9,
-      "rank_diff": -32
+      "rank_diff": -25
     },
     {
-      "feature": "dest_roll14_delay_p90",
+      "feature": "us_haar_e4",
+      "family": "Продвинутые TS (FracDiff/Haar/EGARCH)",
+      "xgb_mean_abs_shap": 0.009027490392327309,
+      "xgb_mean_shap": -0.0028575402684509754,
+      "xgb_std_shap": 0.012006991542875767,
+      "lr_mean_abs_shap": 0.002538108060486035,
+      "lr_mean_shap": 0.00032854394877726735,
+      "corr_val_shap": -0.3551,
+      "xgb_rank": 35,
+      "lr_rank": 70,
+      "rank_diff": 35
+    },
+    {
+      "feature": "route_roll7_dr",
       "family": "Каузальные D-1 лаги и отмены",
-      "xgb_mean_abs_shap": 0.004009291063994169,
-      "xgb_mean_shap": 0.0030661383643746376,
-      "xgb_std_shap": 0.004224325530230999,
-      "lr_mean_abs_shap": 0.011095611514793888,
-      "lr_mean_shap": 0.009674416949510031,
-      "corr_val_shap": 0.6651,
-      "xgb_rank": 42,
-      "lr_rank": 54,
-      "rank_diff": 12
+      "xgb_mean_abs_shap": 0.008035529404878616,
+      "xgb_mean_shap": 0.0020692478865385056,
+      "xgb_std_shap": 0.009280847385525703,
+      "lr_mean_abs_shap": 0.012084396969476725,
+      "lr_mean_shap": 0.0059145894705960305,
+      "corr_val_shap": 0.7752,
+      "xgb_rank": 36,
+      "lr_rank": 55,
+      "rank_diff": 19
     },
     {
-      "feature": "f_hour1_x_dow_sin1",
+      "feature": "tfm3_orig_q50",
+      "family": "Google TimesFM 3.0",
+      "xgb_mean_abs_shap": 0.007922635413706303,
+      "xgb_mean_shap": 0.00647714314982295,
+      "xgb_std_shap": 0.009499665349721909,
+      "lr_mean_abs_shap": 0.07134746595750092,
+      "lr_mean_shap": 0.06786823935556399,
+      "corr_val_shap": 0.8767,
+      "xgb_rank": 37,
+      "lr_rank": 15,
+      "rank_diff": -22
+    },
+    {
+      "feature": "dow",
       "family": "Календарь и сезонность",
-      "xgb_mean_abs_shap": 0.003981520887464285,
-      "xgb_mean_shap": -0.00019439600873738527,
-      "xgb_std_shap": 0.007515286095440388,
-      "lr_mean_abs_shap": 0.0009557985056070966,
-      "lr_mean_shap": 3.289310094920982e-05,
-      "corr_val_shap": -0.6274,
-      "xgb_rank": 43,
-      "lr_rank": 71,
-      "rank_diff": 28
+      "xgb_mean_abs_shap": 0.007001160643994808,
+      "xgb_mean_shap": 0.0003567255334928632,
+      "xgb_std_shap": 0.008127237670123577,
+      "lr_mean_abs_shap": 0.020806916459876732,
+      "lr_mean_shap": 0.0006351654568862428,
+      "corr_val_shap": 0.0279,
+      "xgb_rank": 38,
+      "lr_rank": 41,
+      "rank_diff": 3
     },
     {
       "feature": "us_haar_e2",
       "family": "Продвинутые TS (FracDiff/Haar/EGARCH)",
-      "xgb_mean_abs_shap": 0.003643705742433667,
-      "xgb_mean_shap": 0.0017732832347974181,
-      "xgb_std_shap": 0.004510325379669666,
-      "lr_mean_abs_shap": 0.0008680021726797331,
-      "lr_mean_shap": -0.0002713848534530166,
-      "corr_val_shap": 0.7522,
-      "xgb_rank": 44,
-      "lr_rank": 72,
-      "rank_diff": 28
+      "xgb_mean_abs_shap": 0.005918797105550766,
+      "xgb_mean_shap": 0.0012779629323631525,
+      "xgb_std_shap": 0.009403644129633904,
+      "lr_mean_abs_shap": 0.00044886918134217594,
+      "lr_mean_shap": -0.00014034100470284048,
+      "corr_val_shap": 0.6132,
+      "xgb_rank": 39,
+      "lr_rank": 74,
+      "rank_diff": 35
     },
     {
       "feature": "orig_sched_day",
       "family": "Физика расписания и загрузка",
-      "xgb_mean_abs_shap": 0.003140652785077691,
-      "xgb_mean_shap": -0.00042288083932362497,
-      "xgb_std_shap": 0.004165315069258213,
-      "lr_mean_abs_shap": 0.0746969015555885,
-      "lr_mean_shap": 0.0056294879738924795,
-      "corr_val_shap": 0.6194,
-      "xgb_rank": 45,
+      "xgb_mean_abs_shap": 0.005694430787116289,
+      "xgb_mean_shap": 0.0003435526159591973,
+      "xgb_std_shap": 0.007165778428316116,
+      "lr_mean_abs_shap": 0.07536504204133433,
+      "lr_mean_shap": 0.005679841987928501,
+      "corr_val_shap": 0.7848,
+      "xgb_rank": 40,
       "lr_rank": 14,
-      "rank_diff": -31
+      "rank_diff": -26
     },
     {
-      "feature": "air_spec_entropy",
-      "family": "Продвинутые TS (FracDiff/Haar/EGARCH)",
-      "xgb_mean_abs_shap": 0.003097603563219309,
-      "xgb_mean_shap": -8.135004463838413e-05,
-      "xgb_std_shap": 0.005167031195014715,
-      "lr_mean_abs_shap": 0.0669592062739992,
-      "lr_mean_shap": -0.009053050796410621,
-      "corr_val_shap": 0.5523,
-      "xgb_rank": 46,
-      "lr_rank": 15,
-      "rank_diff": -31
-    },
-    {
-      "feature": "dep_hour",
-      "family": "Физика расписания и загрузка",
-      "xgb_mean_abs_shap": 0.0029993578791618347,
-      "xgb_mean_shap": -0.0007616343791596591,
-      "xgb_std_shap": 0.0034243911504745483,
-      "lr_mean_abs_shap": 0.04782303805961318,
-      "lr_mean_shap": 0.0005170058530761489,
-      "corr_val_shap": 0.734,
-      "xgb_rank": 47,
-      "lr_rank": 22,
-      "rank_diff": -25
-    },
-    {
-      "feature": "in_xmas_ny",
+      "feature": "f_hour1_x_dow_sin1",
       "family": "Календарь и сезонность",
-      "xgb_mean_abs_shap": 0.0029654770623892546,
-      "xgb_mean_shap": -0.0029653392266482115,
-      "xgb_std_shap": 0.0010721945436671376,
-      "lr_mean_abs_shap": 0.01403447378589984,
-      "lr_mean_shap": -0.01403447378589984,
-      "corr_val_shap": 0.0,
-      "xgb_rank": 48,
-      "lr_rank": 50,
-      "rank_diff": 2
+      "xgb_mean_abs_shap": 0.005019788630306721,
+      "xgb_mean_shap": -0.0001938662026077509,
+      "xgb_std_shap": 0.00908023864030838,
+      "lr_mean_abs_shap": 0.0012700208174970837,
+      "lr_mean_shap": -4.370683016604559e-05,
+      "corr_val_shap": -0.7077,
+      "xgb_rank": 41,
+      "lr_rank": 72,
+      "rank_diff": 31
     },
     {
-      "feature": "sched_pad_min",
-      "family": "Физика расписания и загрузка",
-      "xgb_mean_abs_shap": 0.0029307964723557234,
-      "xgb_mean_shap": 4.0509479731554165e-05,
-      "xgb_std_shap": 0.0036659869365394115,
-      "lr_mean_abs_shap": 0.009322500536102138,
-      "lr_mean_shap": 0.0012428583104318435,
-      "corr_val_shap": 0.4697,
-      "xgb_rank": 49,
-      "lr_rank": 59,
-      "rank_diff": 10
-    },
-    {
-      "feature": "f_hour_sin3",
-      "family": "Календарь и сезонность",
-      "xgb_mean_abs_shap": 0.0029267757199704647,
-      "xgb_mean_shap": -0.0002173009852413088,
-      "xgb_std_shap": 0.0034729433245956898,
-      "lr_mean_abs_shap": 0.022033807075515395,
-      "lr_mean_shap": -0.0011716939453323377,
-      "corr_val_shap": 0.8378,
-      "xgb_rank": 50,
-      "lr_rank": 40,
-      "rank_diff": -10
-    },
-    {
-      "feature": "air_roll14_delay_p90",
+      "feature": "orig_roll14_delay_p90",
       "family": "Каузальные D-1 лаги и отмены",
-      "xgb_mean_abs_shap": 0.002013855380937457,
-      "xgb_mean_shap": -0.00033194408752024174,
-      "xgb_std_shap": 0.002805661875754595,
-      "lr_mean_abs_shap": 0.018245245339006608,
-      "lr_mean_shap": -0.01742629895701697,
-      "corr_val_shap": -0.6511,
-      "xgb_rank": 51,
-      "lr_rank": 45,
-      "rank_diff": -6
+      "xgb_mean_abs_shap": 0.004494893830269575,
+      "xgb_mean_shap": -0.002831022720783949,
+      "xgb_std_shap": 0.0069023496471345425,
+      "lr_mean_abs_shap": 0.021006084443165072,
+      "lr_mean_shap": -0.017796968420094404,
+      "corr_val_shap": -0.726,
+      "xgb_rank": 42,
+      "lr_rank": 40,
+      "rank_diff": -2
+    },
+    {
+      "feature": "dest_roll14_delay_p90",
+      "family": "Каузальные D-1 лаги и отмены",
+      "xgb_mean_abs_shap": 0.00433235801756382,
+      "xgb_mean_shap": 0.0034244819544255733,
+      "xgb_std_shap": 0.004345399793237448,
+      "lr_mean_abs_shap": 0.011598981622400988,
+      "lr_mean_shap": 0.010113312299659756,
+      "corr_val_shap": 0.7278,
+      "xgb_rank": 43,
+      "lr_rank": 56,
+      "rank_diff": 13
     },
     {
       "feature": "air_roll7_cancel",
       "family": "Каузальные D-1 лаги и отмены",
-      "xgb_mean_abs_shap": 0.0019745007157325745,
-      "xgb_mean_shap": 0.00048561638686805964,
-      "xgb_std_shap": 0.0026795431040227413,
-      "lr_mean_abs_shap": 0.011523174155552443,
-      "lr_mean_shap": 3.72988241729983e-05,
-      "corr_val_shap": -0.8091,
+      "xgb_mean_abs_shap": 0.004061693791300058,
+      "xgb_mean_shap": 0.0010224927682429552,
+      "xgb_std_shap": 0.005100146867334843,
+      "lr_mean_abs_shap": 0.010522965383344539,
+      "lr_mean_shap": 3.406129511830667e-05,
+      "corr_val_shap": -0.8201,
+      "xgb_rank": 44,
+      "lr_rank": 58,
+      "rank_diff": 14
+    },
+    {
+      "feature": "orig_cum_day_flights",
+      "family": "Физика расписания и загрузка",
+      "xgb_mean_abs_shap": 0.0038683481980115175,
+      "xgb_mean_shap": 0.00031415343983098865,
+      "xgb_std_shap": 0.005194168537855148,
+      "lr_mean_abs_shap": 0.006669448584846303,
+      "lr_mean_shap": 0.0002159481253116635,
+      "corr_val_shap": 0.8492,
+      "xgb_rank": 45,
+      "lr_rank": 62,
+      "rank_diff": 17
+    },
+    {
+      "feature": "DISTANCE",
+      "family": "Физика расписания и загрузка",
+      "xgb_mean_abs_shap": 0.003546074265614152,
+      "xgb_mean_shap": 0.00039628968806937337,
+      "xgb_std_shap": 0.005219793412834406,
+      "lr_mean_abs_shap": 0.019210094626032046,
+      "lr_mean_shap": 0.0010706909749866522,
+      "corr_val_shap": 0.8052,
+      "xgb_rank": 46,
+      "lr_rank": 45,
+      "rank_diff": -1
+    },
+    {
+      "feature": "air_roll14_delay_p90",
+      "family": "Каузальные D-1 лаги и отмены",
+      "xgb_mean_abs_shap": 0.0035316115245223045,
+      "xgb_mean_shap": -0.001675381325185299,
+      "xgb_std_shap": 0.004475443623960018,
+      "lr_mean_abs_shap": 0.020348706567949466,
+      "lr_mean_shap": -0.01943534534356714,
+      "corr_val_shap": -0.7393,
+      "xgb_rank": 47,
+      "lr_rank": 42,
+      "rank_diff": -5
+    },
+    {
+      "feature": "f_hour_sin3",
+      "family": "Календарь и сезонность",
+      "xgb_mean_abs_shap": 0.0032352821435779333,
+      "xgb_mean_shap": -0.00022405681374948472,
+      "xgb_std_shap": 0.00407335115596652,
+      "lr_mean_abs_shap": 0.021572014958413554,
+      "lr_mean_shap": -0.0011471371800962618,
+      "corr_val_shap": 0.8496,
+      "xgb_rank": 48,
+      "lr_rank": 37,
+      "rank_diff": -11
+    },
+    {
+      "feature": "air_spec_entropy",
+      "family": "Продвинутые TS (FracDiff/Haar/EGARCH)",
+      "xgb_mean_abs_shap": 0.0032287712674587965,
+      "xgb_mean_shap": -0.00023989124747458845,
+      "xgb_std_shap": 0.00560374278575182,
+      "lr_mean_abs_shap": 0.06407202134416602,
+      "lr_mean_shap": -0.008662696231551326,
+      "corr_val_shap": 0.5441,
+      "xgb_rank": 49,
+      "lr_rank": 17,
+      "rank_diff": -32
+    },
+    {
+      "feature": "air_mom_7_30",
+      "family": "Каузальные D-1 лаги и отмены",
+      "xgb_mean_abs_shap": 0.002938203513622284,
+      "xgb_mean_shap": -0.0010091763688251376,
+      "xgb_std_shap": 0.0036916034296154976,
+      "lr_mean_abs_shap": 0.023368154360183798,
+      "lr_mean_shap": 0.00015612609829585366,
+      "corr_val_shap": 0.553,
+      "xgb_rank": 50,
+      "lr_rank": 36,
+      "rank_diff": -14
+    },
+    {
+      "feature": "orig_roll7_cancel",
+      "family": "Каузальные D-1 лаги и отмены",
+      "xgb_mean_abs_shap": 0.0029140980914235115,
+      "xgb_mean_shap": -2.2987962438492104e-05,
+      "xgb_std_shap": 0.003976840525865555,
+      "lr_mean_abs_shap": 0.006412798648062633,
+      "lr_mean_shap": 2.9848164020570688e-05,
+      "corr_val_shap": -0.4839,
+      "xgb_rank": 51,
+      "lr_rank": 63,
+      "rank_diff": 12
+    },
+    {
+      "feature": "in_xmas_ny",
+      "family": "Календарь и сезонность",
+      "xgb_mean_abs_shap": 0.0029119334649294615,
+      "xgb_mean_shap": -0.0028089252300560474,
+      "xgb_std_shap": 0.0013732502702623606,
+      "lr_mean_abs_shap": 0.013431301067082242,
+      "lr_mean_shap": -0.013431301067082242,
+      "corr_val_shap": 0.0,
       "xgb_rank": 52,
       "lr_rank": 53,
       "rank_diff": 1
     },
     {
-      "feature": "orig_roll14_delay_p90",
-      "family": "Каузальные D-1 лаги и отмены",
-      "xgb_mean_abs_shap": 0.0017176334513351321,
-      "xgb_mean_shap": -0.0005602589808404446,
-      "xgb_std_shap": 0.00295086856931448,
-      "lr_mean_abs_shap": 0.01814181142337813,
-      "lr_mean_shap": -0.015370272639755251,
-      "corr_val_shap": -0.6044,
-      "xgb_rank": 53,
-      "lr_rank": 46,
-      "rank_diff": -7
-    },
-    {
-      "feature": "f_hour_cos2",
-      "family": "Календарь и сезонность",
-      "xgb_mean_abs_shap": 0.0017160245915874839,
-      "xgb_mean_shap": 1.4132644537312444e-05,
-      "xgb_std_shap": 0.002311686985194683,
-      "lr_mean_abs_shap": 0.032496683034344734,
-      "lr_mean_shap": 0.0002574763341983207,
-      "corr_val_shap": -0.5423,
-      "xgb_rank": 54,
-      "lr_rank": 29,
-      "rank_diff": -25
-    },
-    {
-      "feature": "orig_haar_e2",
-      "family": "Продвинутые TS (FracDiff/Haar/EGARCH)",
-      "xgb_mean_abs_shap": 0.0015165009535849094,
-      "xgb_mean_shap": 0.0003832584770862013,
-      "xgb_std_shap": 0.0026091840118169785,
-      "lr_mean_abs_shap": 0.010105162988273,
-      "lr_mean_shap": 0.0022288522950888565,
-      "corr_val_shap": 0.5361,
-      "xgb_rank": 55,
-      "lr_rank": 56,
-      "rank_diff": 1
-    },
-    {
-      "feature": "orig_roll7_cancel",
-      "family": "Каузальные D-1 лаги и отмены",
-      "xgb_mean_abs_shap": 0.0014967485330998898,
-      "xgb_mean_shap": 3.6486882891040295e-05,
-      "xgb_std_shap": 0.002091644098982215,
-      "lr_mean_abs_shap": 0.006125226323808105,
-      "lr_mean_shap": 2.8509667932794703e-05,
-      "corr_val_shap": -0.4847,
-      "xgb_rank": 56,
-      "lr_rank": 65,
-      "rank_diff": 9
-    },
-    {
       "feature": "air_roll3_dr",
       "family": "Каузальные D-1 лаги и отмены",
-      "xgb_mean_abs_shap": 0.0014512556372210383,
-      "xgb_mean_shap": -0.0006315132486633956,
-      "xgb_std_shap": 0.0016800033627077937,
-      "lr_mean_abs_shap": 0.018998003758852335,
-      "lr_mean_shap": -0.016514090140193675,
-      "corr_val_shap": -0.4864,
-      "xgb_rank": 57,
+      "xgb_mean_abs_shap": 0.0027056504040956497,
+      "xgb_mean_shap": -0.0016156198689714074,
+      "xgb_std_shap": 0.003033741842955351,
+      "lr_mean_abs_shap": 0.020042327776551464,
+      "lr_mean_shap": -0.01742187293583697,
+      "corr_val_shap": -0.1946,
+      "xgb_rank": 53,
       "lr_rank": 44,
-      "rank_diff": -13
-    },
-    {
-      "feature": "air_same_dow4w_dr",
-      "family": "Каузальные D-1 лаги и отмены",
-      "xgb_mean_abs_shap": 0.001444486202672124,
-      "xgb_mean_shap": 0.0005294153233990073,
-      "xgb_std_shap": 0.0020194139797240496,
-      "lr_mean_abs_shap": 0.000542834419255934,
-      "lr_mean_shap": -0.000493106849747756,
-      "corr_val_shap": -0.1755,
-      "xgb_rank": 58,
-      "lr_rank": 73,
-      "rank_diff": 15
-    },
-    {
-      "feature": "air_mom_7_30",
-      "family": "Каузальные D-1 лаги и отмены",
-      "xgb_mean_abs_shap": 0.001341518247500062,
-      "xgb_mean_shap": -0.0002971668145619333,
-      "xgb_std_shap": 0.0019794399850070477,
-      "lr_mean_abs_shap": 0.02456680876600561,
-      "lr_mean_shap": 0.00016413448580911876,
-      "corr_val_shap": 0.4142,
-      "xgb_rank": 59,
-      "lr_rank": 34,
-      "rank_diff": -25
-    },
-    {
-      "feature": "dest_roll7_std_dr",
-      "family": "Каузальные D-1 лаги и отмены",
-      "xgb_mean_abs_shap": 0.0013119253562763333,
-      "xgb_mean_shap": 3.164617010043003e-05,
-      "xgb_std_shap": 0.001960522960871458,
-      "lr_mean_abs_shap": 0.01260691828327547,
-      "lr_mean_shap": -0.0039750166124816015,
-      "corr_val_shap": 0.6195,
-      "xgb_rank": 60,
-      "lr_rank": 52,
-      "rank_diff": -8
-    },
-    {
-      "feature": "air_roll7_std_dr",
-      "family": "Каузальные D-1 лаги и отмены",
-      "xgb_mean_abs_shap": 0.0012237270129844546,
-      "xgb_mean_shap": -0.00019778101705014706,
-      "xgb_std_shap": 0.0017100527184084058,
-      "lr_mean_abs_shap": 0.008546737902380641,
-      "lr_mean_shap": 0.0028335442488154733,
-      "corr_val_shap": -0.5808,
-      "xgb_rank": 61,
-      "lr_rank": 61,
-      "rank_diff": 0
-    },
-    {
-      "feature": "tz_diff",
-      "family": "Физика расписания и загрузка",
-      "xgb_mean_abs_shap": 0.0010624962160363793,
-      "xgb_mean_shap": -1.4862489479128271e-05,
-      "xgb_std_shap": 0.0017104069702327251,
-      "lr_mean_abs_shap": 0.01459106918105021,
-      "lr_mean_shap": -6.0488271490649515e-05,
-      "corr_val_shap": -0.6133,
-      "xgb_rank": 62,
-      "lr_rank": 49,
-      "rank_diff": -13
-    },
-    {
-      "feature": "dest_lag7_dr",
-      "family": "Каузальные D-1 лаги и отмены",
-      "xgb_mean_abs_shap": 0.00100183195900172,
-      "xgb_mean_shap": 0.0005018819938413799,
-      "xgb_std_shap": 0.0021366288419812918,
-      "lr_mean_abs_shap": 0.010631791282971523,
-      "lr_mean_shap": 0.007952912029587896,
-      "corr_val_shap": 0.747,
-      "xgb_rank": 63,
-      "lr_rank": 55,
-      "rank_diff": -8
-    },
-    {
-      "feature": "DEST_TZ",
-      "family": "Физика расписания и загрузка",
-      "xgb_mean_abs_shap": 0.0009932703105732799,
-      "xgb_mean_shap": 3.377481334609911e-05,
-      "xgb_std_shap": 0.0017541993875056505,
-      "lr_mean_abs_shap": 0.026590347669608126,
-      "lr_mean_shap": 0.0008822436729899472,
-      "corr_val_shap": 0.1156,
-      "xgb_rank": 64,
-      "lr_rank": 33,
-      "rank_diff": -31
-    },
-    {
-      "feature": "dest_hour_load_ratio",
-      "family": "Физика расписания и загрузка",
-      "xgb_mean_abs_shap": 0.0009276643977500498,
-      "xgb_mean_shap": -5.645801866194233e-05,
-      "xgb_std_shap": 0.001245396677404642,
-      "lr_mean_abs_shap": 0.0027127633987891974,
-      "lr_mean_shap": 1.900682158741833e-05,
-      "corr_val_shap": 0.7533,
-      "xgb_rank": 65,
-      "lr_rank": 70,
-      "rank_diff": 5
-    },
-    {
-      "feature": "orig_spec_entropy",
-      "family": "Продвинутые TS (FracDiff/Haar/EGARCH)",
-      "xgb_mean_abs_shap": 0.0008812122396193445,
-      "xgb_mean_shap": -6.176156148285372e-06,
-      "xgb_std_shap": 0.0013549590948969126,
-      "lr_mean_abs_shap": 0.05933242775177995,
-      "lr_mean_shap": -0.0017425722813464752,
-      "corr_val_shap": 0.6085,
-      "xgb_rank": 66,
-      "lr_rank": 17,
-      "rank_diff": -49
-    },
-    {
-      "feature": "orig_roll3_dr",
-      "family": "Каузальные D-1 лаги и отмены",
-      "xgb_mean_abs_shap": 0.000834368634968996,
-      "xgb_mean_shap": -0.00014035997446626425,
-      "xgb_std_shap": 0.0012983210617676377,
-      "lr_mean_abs_shap": 0.04278240471750318,
-      "lr_mean_shap": 0.03426387687878956,
-      "corr_val_shap": -0.3024,
-      "xgb_rank": 67,
-      "lr_rank": 24,
-      "rank_diff": -43
-    },
-    {
-      "feature": "in_memorial_labor",
-      "family": "Календарь и сезонность",
-      "xgb_mean_abs_shap": 0.000803562521468848,
-      "xgb_mean_shap": 0.0007954081520438194,
-      "xgb_std_shap": 0.00033707465627230704,
-      "lr_mean_abs_shap": 0.002887805371722434,
-      "lr_mean_shap": 0.002887805371722434,
-      "corr_val_shap": 0.0,
-      "xgb_rank": 68,
-      "lr_rank": 69,
-      "rank_diff": 1
+      "rank_diff": -9
     },
     {
       "feature": "orig_cum_day_frac",
       "family": "Физика расписания и загрузка",
-      "xgb_mean_abs_shap": 0.0007786694332025945,
-      "xgb_mean_shap": 7.896540046203882e-05,
-      "xgb_std_shap": 0.001119122258387506,
-      "lr_mean_abs_shap": 0.009801848163835515,
-      "lr_mean_shap": 0.00041484889365100893,
-      "corr_val_shap": -0.1112,
-      "xgb_rank": 69,
-      "lr_rank": 58,
-      "rank_diff": -11
+      "xgb_mean_abs_shap": 0.002676078351214528,
+      "xgb_mean_shap": 0.00017163345182780176,
+      "xgb_std_shap": 0.0035902089439332485,
+      "lr_mean_abs_shap": 0.005986877938935599,
+      "lr_mean_shap": 0.0002533858562056321,
+      "corr_val_shap": -0.132,
+      "xgb_rank": 54,
+      "lr_rank": 65,
+      "rank_diff": 11
+    },
+    {
+      "feature": "sched_pad_min",
+      "family": "Физика расписания и загрузка",
+      "xgb_mean_abs_shap": 0.0025719711557030678,
+      "xgb_mean_shap": 0.000296925863949582,
+      "xgb_std_shap": 0.0040216525085270405,
+      "lr_mean_abs_shap": 0.02748958329571232,
+      "lr_mean_shap": 0.003664859757001372,
+      "corr_val_shap": -0.68,
+      "xgb_rank": 55,
+      "lr_rank": 35,
+      "rank_diff": -20
+    },
+    {
+      "feature": "f_hour_cos2",
+      "family": "Календарь и сезонность",
+      "xgb_mean_abs_shap": 0.002374636474996805,
+      "xgb_mean_shap": -0.00032486539566889405,
+      "xgb_std_shap": 0.0035975424107164145,
+      "lr_mean_abs_shap": 0.03470641095263692,
+      "lr_mean_shap": 0.0002749843562747966,
+      "corr_val_shap": 0.5951,
+      "xgb_rank": 56,
+      "lr_rank": 28,
+      "rank_diff": -28
+    },
+    {
+      "feature": "orig_haar_e2",
+      "family": "Продвинутые TS (FracDiff/Haar/EGARCH)",
+      "xgb_mean_abs_shap": 0.0022505423985421658,
+      "xgb_mean_shap": 0.0003786016895901412,
+      "xgb_std_shap": 0.0035436684265732765,
+      "lr_mean_abs_shap": 0.010894610147179204,
+      "lr_mean_shap": 0.0024029772561628567,
+      "corr_val_shap": 0.5653,
+      "xgb_rank": 57,
+      "lr_rank": 57,
+      "rank_diff": 0
+    },
+    {
+      "feature": "air_same_dow4w_dr",
+      "family": "Каузальные D-1 лаги и отмены",
+      "xgb_mean_abs_shap": 0.002185243647545576,
+      "xgb_mean_shap": -0.0004110947484150529,
+      "xgb_std_shap": 0.0030327613931149244,
+      "lr_mean_abs_shap": 0.005646439177707702,
+      "lr_mean_shap": -0.005129184400333726,
+      "corr_val_shap": -0.2566,
+      "xgb_rank": 58,
+      "lr_rank": 66,
+      "rank_diff": 8
+    },
+    {
+      "feature": "dest_lag7_dr",
+      "family": "Каузальные D-1 лаги и отмены",
+      "xgb_mean_abs_shap": 0.002172514097765088,
+      "xgb_mean_shap": 0.0008938544197008014,
+      "xgb_std_shap": 0.0037782147992402315,
+      "lr_mean_abs_shap": 0.00964819186824596,
+      "lr_mean_shap": 0.007217148938546458,
+      "corr_val_shap": 0.8226,
+      "xgb_rank": 59,
+      "lr_rank": 59,
+      "rank_diff": 0
+    },
+    {
+      "feature": "air_roll7_std_dr",
+      "family": "Каузальные D-1 лаги и отмены",
+      "xgb_mean_abs_shap": 0.0021082977764308453,
+      "xgb_mean_shap": -0.000375008094124496,
+      "xgb_std_shap": 0.0024892629589885473,
+      "lr_mean_abs_shap": 0.009002719673144944,
+      "lr_mean_shap": 0.002984718245125106,
+      "corr_val_shap": -0.6279,
+      "xgb_rank": 60,
+      "lr_rank": 61,
+      "rank_diff": 1
+    },
+    {
+      "feature": "dest_roll7_std_dr",
+      "family": "Каузальные D-1 лаги и отмены",
+      "xgb_mean_abs_shap": 0.001838143914937973,
+      "xgb_mean_shap": 0.000258969230344519,
+      "xgb_std_shap": 0.002720699878409505,
+      "lr_mean_abs_shap": 0.013874101061131452,
+      "lr_mean_shap": -0.004374564898577055,
+      "corr_val_shap": 0.4512,
+      "xgb_rank": 61,
+      "lr_rank": 51,
+      "rank_diff": -10
+    },
+    {
+      "feature": "air_roll14_dr",
+      "family": "Каузальные D-1 лаги и отмены",
+      "xgb_mean_abs_shap": 0.0017829221906140447,
+      "xgb_mean_shap": 0.0011940131662413478,
+      "xgb_std_shap": 0.0026070307940244675,
+      "lr_mean_abs_shap": 0.06982277478295879,
+      "lr_mean_shap": 0.06600542528962035,
+      "corr_val_shap": 0.2891,
+      "xgb_rank": 62,
+      "lr_rank": 16,
+      "rank_diff": -46
     },
     {
       "feature": "orig_haar_e4",
       "family": "Продвинутые TS (FracDiff/Haar/EGARCH)",
-      "xgb_mean_abs_shap": 0.0007545184344053268,
-      "xgb_mean_shap": 0.0003046589845325798,
-      "xgb_std_shap": 0.0012470094952732325,
-      "lr_mean_abs_shap": 0.0004117982871766136,
-      "lr_mean_shap": -2.2907850461586588e-05,
-      "corr_val_shap": 0.0705,
-      "xgb_rank": 70,
-      "lr_rank": 74,
-      "rank_diff": 4
-    },
-    {
-      "feature": "air_haar_fast_slow",
-      "family": "Продвинутые TS (FracDiff/Haar/EGARCH)",
-      "xgb_mean_abs_shap": 0.0006882325978949666,
-      "xgb_mean_shap": 3.89443121093791e-05,
-      "xgb_std_shap": 0.0011666571954265237,
-      "lr_mean_abs_shap": 9.630272054832343e-05,
-      "lr_mean_shap": 2.882795878832009e-05,
-      "corr_val_shap": 0.0129,
-      "xgb_rank": 71,
-      "lr_rank": 75,
-      "rank_diff": 4
+      "xgb_mean_abs_shap": 0.0017095663351938128,
+      "xgb_mean_shap": 0.000429098610766232,
+      "xgb_std_shap": 0.002443550853058696,
+      "lr_mean_abs_shap": 0.0012144010959340432,
+      "lr_mean_shap": -6.755569309619953e-05,
+      "corr_val_shap": 0.4287,
+      "xgb_rank": 63,
+      "lr_rank": 73,
+      "rank_diff": 10
     },
     {
       "feature": "orig_mom_7_30",
       "family": "Каузальные D-1 лаги и отмены",
-      "xgb_mean_abs_shap": 0.0006619544001296163,
-      "xgb_mean_shap": 0.00013251943164505064,
-      "xgb_std_shap": 0.001044491771608591,
-      "lr_mean_abs_shap": 0.0031234413627256857,
-      "lr_mean_shap": 0.0005475064261303244,
-      "corr_val_shap": -0.462,
-      "xgb_rank": 72,
-      "lr_rank": 68,
-      "rank_diff": -4
+      "xgb_mean_abs_shap": 0.0016447983216494322,
+      "xgb_mean_shap": 0.0003380109847057611,
+      "xgb_std_shap": 0.0024881900753825903,
+      "lr_mean_abs_shap": 0.005536700863705952,
+      "lr_mean_shap": 0.0009705254398613008,
+      "corr_val_shap": -0.5164,
+      "xgb_rank": 64,
+      "lr_rank": 67,
+      "rank_diff": 3
     },
     {
-      "feature": "dest_sched_arr_hour",
+      "feature": "DEST_TZ",
       "family": "Физика расписания и загрузка",
-      "xgb_mean_abs_shap": 0.0005735646118409932,
-      "xgb_mean_shap": -9.574523573974147e-06,
-      "xgb_std_shap": 0.001045966986566782,
-      "lr_mean_abs_shap": 0.009916194875966641,
-      "lr_mean_shap": -0.00013349368366111287,
-      "corr_val_shap": 0.7237,
-      "xgb_rank": 73,
-      "lr_rank": 57,
-      "rank_diff": -16
+      "xgb_mean_abs_shap": 0.0016291614156216383,
+      "xgb_mean_shap": -1.4231425666366704e-05,
+      "xgb_std_shap": 0.002629710827022791,
+      "lr_mean_abs_shap": 0.027725019363279587,
+      "lr_mean_shap": 0.0009198910529753791,
+      "corr_val_shap": 0.0824,
+      "xgb_rank": 65,
+      "lr_rank": 32,
+      "rank_diff": -33
     },
     {
-      "feature": "dest_roll7_dr",
-      "family": "Каузальные D-1 лаги и отмены",
-      "xgb_mean_abs_shap": 0.0005349183920770884,
-      "xgb_mean_shap": 0.00017557093815412372,
-      "xgb_std_shap": 0.0008258747402578592,
-      "lr_mean_abs_shap": 0.0912476142663389,
-      "lr_mean_shap": 0.08289645943627516,
-      "corr_val_shap": 0.1714,
-      "xgb_rank": 74,
-      "lr_rank": 11,
-      "rank_diff": -63
+      "feature": "orig_spec_entropy",
+      "family": "Продвинутые TS (FracDiff/Haar/EGARCH)",
+      "xgb_mean_abs_shap": 0.0015103582991287112,
+      "xgb_mean_shap": 6.800027040299028e-05,
+      "xgb_std_shap": 0.00215939711779356,
+      "lr_mean_abs_shap": 0.05647890314851049,
+      "lr_mean_shap": -0.0016587652795733447,
+      "corr_val_shap": 0.5021,
+      "xgb_rank": 66,
+      "lr_rank": 19,
+      "rank_diff": -47
     },
     {
       "feature": "dest_mom_7_30",
       "family": "Каузальные D-1 лаги и отмены",
-      "xgb_mean_abs_shap": 0.0005091258208267391,
-      "xgb_mean_shap": 0.0001142197143053636,
-      "xgb_std_shap": 0.000846425537019968,
-      "lr_mean_abs_shap": 0.007461107864284483,
-      "lr_mean_shap": 0.0015071317935975083,
-      "corr_val_shap": -0.3424,
+      "xgb_mean_abs_shap": 0.001398362684994936,
+      "xgb_mean_shap": 0.0003598769544623792,
+      "xgb_std_shap": 0.0021612965501844883,
+      "lr_mean_abs_shap": 0.006402312540962775,
+      "lr_mean_shap": 0.0012932568404783941,
+      "corr_val_shap": -0.4702,
+      "xgb_rank": 67,
+      "lr_rank": 64,
+      "rank_diff": -3
+    },
+    {
+      "feature": "dep_hour",
+      "family": "Физика расписания и загрузка",
+      "xgb_mean_abs_shap": 0.0013728542253375053,
+      "xgb_mean_shap": 0.00017555267550051212,
+      "xgb_std_shap": 0.0018438926199451089,
+      "lr_mean_abs_shap": 0.052267957550785525,
+      "lr_mean_shap": 0.0005650590401305398,
+      "corr_val_shap": -0.1129,
+      "xgb_rank": 68,
+      "lr_rank": 21,
+      "rank_diff": -47
+    },
+    {
+      "feature": "orig_roll3_dr",
+      "family": "Каузальные D-1 лаги и отмены",
+      "xgb_mean_abs_shap": 0.0011356027098372579,
+      "xgb_mean_shap": 0.00048374294419772923,
+      "xgb_std_shap": 0.0017606783658266068,
+      "lr_mean_abs_shap": 0.04095113486903177,
+      "lr_mean_shap": 0.03279723644484983,
+      "corr_val_shap": -0.1616,
+      "xgb_rank": 69,
+      "lr_rank": 26,
+      "rank_diff": -43
+    },
+    {
+      "feature": "air_haar_fast_slow",
+      "family": "Продвинутые TS (FracDiff/Haar/EGARCH)",
+      "xgb_mean_abs_shap": 0.0009709161822684109,
+      "xgb_mean_shap": -5.107094693812542e-05,
+      "xgb_std_shap": 0.001499213627539575,
+      "lr_mean_abs_shap": 0.00013185464232042278,
+      "lr_mean_shap": 3.9470330362624504e-05,
+      "corr_val_shap": -0.0452,
+      "xgb_rank": 70,
+      "lr_rank": 75,
+      "rank_diff": 5
+    },
+    {
+      "feature": "dest_roll7_dr",
+      "family": "Каузальные D-1 лаги и отмены",
+      "xgb_mean_abs_shap": 0.000833075144328177,
+      "xgb_mean_shap": -1.0173540431424044e-05,
+      "xgb_std_shap": 0.0012299714144319296,
+      "lr_mean_abs_shap": 0.08520511267178049,
+      "lr_mean_shap": 0.07740697905528815,
+      "corr_val_shap": -0.1882,
+      "xgb_rank": 71,
+      "lr_rank": 13,
+      "rank_diff": -58
+    },
+    {
+      "feature": "tz_diff",
+      "family": "Физика расписания и загрузка",
+      "xgb_mean_abs_shap": 0.0007195760845206678,
+      "xgb_mean_shap": -2.7251895517110825e-05,
+      "xgb_std_shap": 0.0012833988294005394,
+      "lr_mean_abs_shap": 0.017034780386026804,
+      "lr_mean_shap": -7.061884279952327e-05,
+      "corr_val_shap": -0.522,
+      "xgb_rank": 72,
+      "lr_rank": 48,
+      "rank_diff": -24
+    },
+    {
+      "feature": "in_memorial_labor",
+      "family": "Календарь и сезонность",
+      "xgb_mean_abs_shap": 0.0006611420540139079,
+      "xgb_mean_shap": 0.0006192411528900266,
+      "xgb_std_shap": 0.0005512740463018417,
+      "lr_mean_abs_shap": 0.0025064921687587326,
+      "lr_mean_shap": 0.0025064921687587326,
+      "corr_val_shap": 0.0,
+      "xgb_rank": 73,
+      "lr_rank": 71,
+      "rank_diff": -2
+    },
+    {
+      "feature": "dest_hour_load_ratio",
+      "family": "Физика расписания и загрузка",
+      "xgb_mean_abs_shap": 0.0003221567894797772,
+      "xgb_mean_shap": -1.3235186088422779e-05,
+      "xgb_std_shap": 0.0006132133421488106,
+      "lr_mean_abs_shap": 0.002991228941877523,
+      "lr_mean_shap": -2.095787448723475e-05,
+      "corr_val_shap": 0.0785,
+      "xgb_rank": 74,
+      "lr_rank": 69,
+      "rank_diff": -5
+    },
+    {
+      "feature": "dest_sched_arr_hour",
+      "family": "Физика расписания и загрузка",
+      "xgb_mean_abs_shap": 0.00031818810384720564,
+      "xgb_mean_shap": 1.070105497547047e-07,
+      "xgb_std_shap": 0.0006214684690348804,
+      "lr_mean_abs_shap": 0.014592640244498153,
+      "lr_mean_shap": -0.00019644887226861492,
+      "corr_val_shap": 0.4802,
       "xgb_rank": 75,
-      "lr_rank": 62,
-      "rank_diff": -13
+      "lr_rank": 50,
+      "rank_diff": -25
     }
   ],
   "family_shap": [
     {
       "family": "Aux-регрессоры (Huber/q82)",
-      "xgb_mean_abs_shap": 0.5138,
-      "lr_mean_abs_shap": 0.3144,
-      "xgb_share_pct": 34.3873,
-      "lr_share_pct": 10.3604
+      "xgb_mean_abs_shap": 0.5421,
+      "lr_mean_abs_shap": 0.3543,
+      "xgb_share_pct": 34.5349,
+      "lr_share_pct": 11.6483
     },
     {
       "family": "Каузальные D-1 лаги и отмены",
-      "xgb_mean_abs_shap": 0.2749,
-      "lr_mean_abs_shap": 0.983,
-      "xgb_share_pct": 18.3996,
-      "lr_share_pct": 32.39
+      "xgb_mean_abs_shap": 0.3298,
+      "lr_mean_abs_shap": 0.9782,
+      "xgb_share_pct": 21.0108,
+      "lr_share_pct": 32.164
     },
     {
       "family": "OOF Target Encoding",
-      "xgb_mean_abs_shap": 0.1912,
-      "lr_mean_abs_shap": 0.4253,
-      "xgb_share_pct": 12.7975,
-      "lr_share_pct": 14.0127
+      "xgb_mean_abs_shap": 0.1623,
+      "lr_mean_abs_shap": 0.3936,
+      "xgb_share_pct": 10.3377,
+      "lr_share_pct": 12.9427
     },
     {
       "family": "Google TimesFM 3.0",
-      "xgb_mean_abs_shap": 0.1683,
-      "lr_mean_abs_shap": 0.213,
-      "xgb_share_pct": 11.2612,
-      "lr_share_pct": 7.0192
+      "xgb_mean_abs_shap": 0.157,
+      "lr_mean_abs_shap": 0.2005,
+      "xgb_share_pct": 10.0028,
+      "lr_share_pct": 6.5928
     },
     {
       "family": "Категории (а/к, аэропорты)",
-      "xgb_mean_abs_shap": 0.1222,
-      "lr_mean_abs_shap": 0.2566,
-      "xgb_share_pct": 8.1793,
-      "lr_share_pct": 8.4536
+      "xgb_mean_abs_shap": 0.1343,
+      "lr_mean_abs_shap": 0.2479,
+      "xgb_share_pct": 8.5546,
+      "lr_share_pct": 8.1497
     },
     {
       "family": "Продвинутые TS (FracDiff/Haar/EGARCH)",
-      "xgb_mean_abs_shap": 0.1078,
-      "lr_mean_abs_shap": 0.2993,
-      "xgb_share_pct": 7.2111,
-      "lr_share_pct": 9.863
-    },
-    {
-      "family": "Физика расписания и загрузка",
-      "xgb_mean_abs_shap": 0.0585,
-      "lr_mean_abs_shap": 0.3881,
-      "xgb_share_pct": 3.9117,
-      "lr_share_pct": 12.7875
+      "xgb_mean_abs_shap": 0.1166,
+      "lr_mean_abs_shap": 0.291,
+      "xgb_share_pct": 7.4301,
+      "lr_share_pct": 9.5669
     },
     {
       "family": "Календарь и сезонность",
-      "xgb_mean_abs_shap": 0.0576,
-      "lr_mean_abs_shap": 0.1552,
-      "xgb_share_pct": 3.8523,
-      "lr_share_pct": 5.1134
+      "xgb_mean_abs_shap": 0.0661,
+      "lr_mean_abs_shap": 0.1672,
+      "xgb_share_pct": 4.2132,
+      "lr_share_pct": 5.4961
+    },
+    {
+      "family": "Физика расписания и загрузка",
+      "xgb_mean_abs_shap": 0.0615,
+      "lr_mean_abs_shap": 0.4088,
+      "xgb_share_pct": 3.9159,
+      "lr_share_pct": 13.4396
     }
   ],
   "xgb_vs_logreg": {
-    "global_spearman_rho": 0.5335,
-    "global_spearman_p": 8.27e-07,
-    "global_pearson_r": 0.5091,
-    "top10_overlap": 4,
-    "top15_overlap": 5,
-    "local_cosine_mean": 0.5316,
-    "local_cosine_median": 0.508,
-    "local_spearman_mean": 0.561,
+    "global_spearman_rho": 0.4939,
+    "global_spearman_p": 6.71e-06,
+    "global_pearson_r": 0.5733,
+    "top10_overlap": 6,
+    "top15_overlap": 7,
+    "local_cosine_mean": 0.5697,
+    "local_cosine_median": 0.5463,
+    "local_spearman_mean": 0.5775,
     "top_xgb_higher_than_lr": [
       {
         "feature": "tfm3_orig_vs_roll7",
         "family": "Google TimesFM 3.0",
-        "xgb_rank": 24,
-        "lr_rank": 66,
-        "rank_diff": 42,
-        "xgb_mean_abs_shap": 0.017084576189517975,
-        "lr_mean_abs_shap": 0.0037909548185093137
-      },
-      {
-        "feature": "vonmises_summer_peak",
-        "family": "Календарь и сезонность",
-        "xgb_rank": 23,
-        "lr_rank": 64,
-        "rank_diff": 41,
-        "xgb_mean_abs_shap": 0.01822909712791443,
-        "lr_mean_abs_shap": 0.006575262862034978
-      },
-      {
-        "feature": "tfm3_air_q50",
-        "family": "Google TimesFM 3.0",
-        "xgb_rank": 6,
-        "lr_rank": 42,
-        "rank_diff": 36,
-        "xgb_mean_abs_shap": 0.044993385672569275,
-        "lr_mean_abs_shap": 0.019759967482391012
+        "xgb_rank": 19,
+        "lr_rank": 68,
+        "rank_diff": 49,
+        "xgb_mean_abs_shap": 0.022898666560649872,
+        "lr_mean_abs_shap": 0.004817353200178963
       },
       {
         "feature": "us_roll7_cancel",
         "family": "Каузальные D-1 лаги и отмены",
-        "xgb_rank": 25,
+        "xgb_rank": 21,
         "lr_rank": 60,
-        "rank_diff": 35,
-        "xgb_mean_abs_shap": 0.016977345570921898,
-        "lr_mean_abs_shap": 0.008626527316539505
+        "rank_diff": 39,
+        "xgb_mean_abs_shap": 0.021739741787314415,
+        "lr_mean_abs_shap": 0.009215790140586497
+      },
+      {
+        "feature": "tfm3_air_q50",
+        "family": "Google TimesFM 3.0",
+        "xgb_rank": 17,
+        "lr_rank": 54,
+        "rank_diff": 37,
+        "xgb_mean_abs_shap": 0.027311602607369423,
+        "lr_mean_abs_shap": 0.012202339221334709
       },
       {
         "feature": "us_haar_e4",
         "family": "Продвинутые TS (FracDiff/Haar/EGARCH)",
-        "xgb_rank": 37,
-        "lr_rank": 67,
-        "rank_diff": 30,
-        "xgb_mean_abs_shap": 0.007167175877839327,
-        "lr_mean_abs_shap": 0.0031636714688061205
+        "xgb_rank": 35,
+        "lr_rank": 70,
+        "rank_diff": 35,
+        "xgb_mean_abs_shap": 0.009027490392327309,
+        "lr_mean_abs_shap": 0.002538108060486035
       },
       {
-        "feature": "orig_cum_day_flights",
-        "family": "Физика расписания и загрузка",
-        "xgb_rank": 34,
-        "lr_rank": 63,
-        "rank_diff": 29,
-        "xgb_mean_abs_shap": 0.008368969894945621,
-        "lr_mean_abs_shap": 0.007355092602214512
-      },
-      {
-        "feature": "us_fracdiff",
+        "feature": "us_haar_e2",
         "family": "Продвинутые TS (FracDiff/Haar/EGARCH)",
-        "xgb_rank": 19,
-        "lr_rank": 48,
-        "rank_diff": 29,
-        "xgb_mean_abs_shap": 0.021222995594143867,
-        "lr_mean_abs_shap": 0.014716581198932136
+        "xgb_rank": 39,
+        "lr_rank": 74,
+        "rank_diff": 35,
+        "xgb_mean_abs_shap": 0.005918797105550766,
+        "lr_mean_abs_shap": 0.00044886918134217594
       },
       {
         "feature": "f_hour1_x_dow_sin1",
         "family": "Календарь и сезонность",
-        "xgb_rank": 43,
-        "lr_rank": 71,
-        "rank_diff": 28,
-        "xgb_mean_abs_shap": 0.003981520887464285,
-        "lr_mean_abs_shap": 0.0009557985056070966
+        "xgb_rank": 41,
+        "lr_rank": 72,
+        "rank_diff": 31,
+        "xgb_mean_abs_shap": 0.005019788630306721,
+        "lr_mean_abs_shap": 0.0012700208174970837
+      },
+      {
+        "feature": "orig_lag1_cancel",
+        "family": "Каузальные D-1 лаги и отмены",
+        "xgb_rank": 20,
+        "lr_rank": 46,
+        "rank_diff": 26,
+        "xgb_mean_abs_shap": 0.022218134254217148,
+        "lr_mean_abs_shap": 0.01884622988705887
+      },
+      {
+        "feature": "tfm3_air_q20",
+        "family": "Google TimesFM 3.0",
+        "xgb_rank": 18,
+        "lr_rank": 43,
+        "rank_diff": 25,
+        "xgb_mean_abs_shap": 0.025475967675447464,
+        "lr_mean_abs_shap": 0.0202584085190569
       }
     ],
     "top_lr_higher_than_xgb": [
       {
         "feature": "dest_roll7_dr",
         "family": "Каузальные D-1 лаги и отмены",
-        "xgb_rank": 74,
-        "lr_rank": 11,
-        "rank_diff": -63,
-        "xgb_mean_abs_shap": 0.0005349183920770884,
-        "lr_mean_abs_shap": 0.0912476142663389
+        "xgb_rank": 71,
+        "lr_rank": 13,
+        "rank_diff": -58,
+        "xgb_mean_abs_shap": 0.000833075144328177,
+        "lr_mean_abs_shap": 0.08520511267178049
       },
       {
         "feature": "orig_spec_entropy",
         "family": "Продвинутые TS (FracDiff/Haar/EGARCH)",
         "xgb_rank": 66,
-        "lr_rank": 17,
-        "rank_diff": -49,
-        "xgb_mean_abs_shap": 0.0008812122396193445,
-        "lr_mean_abs_shap": 0.05933242775177995
+        "lr_rank": 19,
+        "rank_diff": -47,
+        "xgb_mean_abs_shap": 0.0015103582991287112,
+        "lr_mean_abs_shap": 0.05647890314851049
+      },
+      {
+        "feature": "dep_hour",
+        "family": "Физика расписания и загрузка",
+        "xgb_rank": 68,
+        "lr_rank": 21,
+        "rank_diff": -47,
+        "xgb_mean_abs_shap": 0.0013728542253375053,
+        "lr_mean_abs_shap": 0.052267957550785525
+      },
+      {
+        "feature": "air_roll14_dr",
+        "family": "Каузальные D-1 лаги и отмены",
+        "xgb_rank": 62,
+        "lr_rank": 16,
+        "rank_diff": -46,
+        "xgb_mean_abs_shap": 0.0017829221906140447,
+        "lr_mean_abs_shap": 0.06982277478295879
       },
       {
         "feature": "orig_roll3_dr",
         "family": "Каузальные D-1 лаги и отмены",
-        "xgb_rank": 67,
-        "lr_rank": 24,
+        "xgb_rank": 69,
+        "lr_rank": 26,
         "rank_diff": -43,
-        "xgb_mean_abs_shap": 0.000834368634968996,
-        "lr_mean_abs_shap": 0.04278240471750318
-      },
-      {
-        "feature": "air_sched_day",
-        "family": "Физика расписания и загрузка",
-        "xgb_rank": 41,
-        "lr_rank": 9,
-        "rank_diff": -32,
-        "xgb_mean_abs_shap": 0.00420544296503067,
-        "lr_mean_abs_shap": 0.09239647736260437
-      },
-      {
-        "feature": "air_spec_entropy",
-        "family": "Продвинутые TS (FracDiff/Haar/EGARCH)",
-        "xgb_rank": 46,
-        "lr_rank": 15,
-        "rank_diff": -31,
-        "xgb_mean_abs_shap": 0.003097603563219309,
-        "lr_mean_abs_shap": 0.0669592062739992
+        "xgb_mean_abs_shap": 0.0011356027098372579,
+        "lr_mean_abs_shap": 0.04095113486903177
       },
       {
         "feature": "DEST_TZ",
         "family": "Физика расписания и загрузка",
-        "xgb_rank": 64,
-        "lr_rank": 33,
-        "rank_diff": -31,
-        "xgb_mean_abs_shap": 0.0009932703105732799,
-        "lr_mean_abs_shap": 0.026590347669608126
+        "xgb_rank": 65,
+        "lr_rank": 32,
+        "rank_diff": -33,
+        "xgb_mean_abs_shap": 0.0016291614156216383,
+        "lr_mean_abs_shap": 0.027725019363279587
       },
       {
-        "feature": "orig_sched_day",
-        "family": "Физика расписания и загрузка",
-        "xgb_rank": 45,
-        "lr_rank": 14,
-        "rank_diff": -31,
-        "xgb_mean_abs_shap": 0.003140652785077691,
-        "lr_mean_abs_shap": 0.0746969015555885
+        "feature": "air_spec_entropy",
+        "family": "Продвинутые TS (FracDiff/Haar/EGARCH)",
+        "xgb_rank": 49,
+        "lr_rank": 17,
+        "rank_diff": -32,
+        "xgb_mean_abs_shap": 0.0032287712674587965,
+        "lr_mean_abs_shap": 0.06407202134416602
       },
       {
-        "feature": "us_roll7_dr",
-        "family": "Каузальные D-1 лаги и отмены",
-        "xgb_rank": 29,
-        "lr_rank": 2,
-        "rank_diff": -27,
-        "xgb_mean_abs_shap": 0.015887603163719177,
-        "lr_mean_abs_shap": 0.24308956074889734
+        "feature": "f_hour_cos2",
+        "family": "Календарь и сезонность",
+        "xgb_rank": 56,
+        "lr_rank": 28,
+        "rank_diff": -28,
+        "xgb_mean_abs_shap": 0.002374636474996805,
+        "lr_mean_abs_shap": 0.03470641095263692
       }
     ],
     "disagreement_analysis": {
@@ -1267,236 +1267,236 @@
       },
       "shap_xgb_top10": [
         {
-          "feature": "aux_delay_huber",
-          "value": 30.2844,
-          "shap": 0.82584
-        },
-        {
           "feature": "aux_delay_q82",
           "value": 105.9066,
-          "shap": 0.43654
+          "shap": 0.75889
+        },
+        {
+          "feature": "aux_delay_huber",
+          "value": 30.2844,
+          "shap": 0.68996
         },
         {
           "feature": "air_lag1_cancel",
           "value": 0.259,
-          "shap": 0.14241
-        },
-        {
-          "feature": "tfm3_air_q50",
-          "value": 0.4912,
-          "shap": 0.13502
-        },
-        {
-          "feature": "tfm3_air_q20",
-          "value": 0.3598,
-          "shap": 0.13184
+          "shap": 0.1863
         },
         {
           "feature": "orig_lag1_cancel",
           "value": 0.1825,
-          "shap": 0.11541
+          "shap": 0.16508
+        },
+        {
+          "feature": "tfm3_air_q20",
+          "value": 0.3598,
+          "shap": 0.12217
         },
         {
           "feature": "ao_roll30_dr",
           "value": 0.3553,
-          "shap": 0.08836
-        },
-        {
-          "feature": "dest_lag1_dr",
-          "value": 0.3521,
-          "shap": 0.07556
+          "shap": 0.10584
         },
         {
           "feature": "tfm3_air_vs_roll7",
           "value": 0.0311,
-          "shap": 0.07549
+          "shap": 0.08466
+        },
+        {
+          "feature": "dest_lag1_dr",
+          "value": 0.3521,
+          "shap": 0.07887
+        },
+        {
+          "feature": "us_roll7_dr",
+          "value": 0.3013,
+          "shap": -0.0735
         },
         {
           "feature": "orig_fracdiff",
           "value": 0.25,
-          "shap": 0.06673
+          "shap": 0.07322
         }
       ],
       "shap_lr_top10": [
         {
           "feature": "aux_delay_huber",
           "value": 30.2844,
-          "shap": 1.43134
+          "shap": 0.97268
+        },
+        {
+          "feature": "aux_delay_q82",
+          "value": 105.9066,
+          "shap": 0.8785
         },
         {
           "feature": "orig_lag1_dr",
           "value": 0.4926,
-          "shap": -0.43864
+          "shap": -0.41785
         },
         {
           "feature": "AIRLINE_CODE",
           "value": "B6",
-          "shap": -0.37284
-        },
-        {
-          "feature": "tfm3_orig_q50",
-          "value": 0.4386,
-          "shap": 0.35288
+          "shap": -0.37944
         },
         {
           "feature": "orig_fracdiff",
           "value": 0.25,
-          "shap": 0.35065
+          "shap": 0.34504
         },
         {
           "feature": "air_lag1_cancel",
           "value": 0.259,
-          "shap": 0.3329
+          "shap": 0.32815
         },
         {
           "feature": "us_roll7_dr",
           "value": 0.3013,
-          "shap": -0.33118
+          "shap": -0.32466
+        },
+        {
+          "feature": "tfm3_orig_q50",
+          "value": 0.4386,
+          "shap": 0.32364
         },
         {
           "feature": "te_AIRLINE_HOUR",
           "value": 0.3152,
-          "shap": 0.29913
+          "shap": 0.27019
         },
         {
           "feature": "dest_roll7_dr",
           "value": 0.428,
-          "shap": 0.27806
-        },
-        {
-          "feature": "orig_lag1_cancel",
-          "value": 0.1825,
-          "shap": 0.22134
+          "shap": 0.25964
         }
       ],
       "lime_xgb_top12": [
         {
-          "rule": "aux_delay_huber > -1.50",
-          "feature": "aux_delay_huber",
-          "weight": 0.08147
+          "rule": "aux_delay_q82 > 22.13",
+          "feature": "aux_delay_q82",
+          "weight": 0.1036
         },
         {
-          "rule": "aux_delay_q82 > 20.60",
-          "feature": "aux_delay_q82",
-          "weight": 0.05703
+          "rule": "aux_delay_huber > -1.50",
+          "feature": "aux_delay_huber",
+          "weight": 0.04687
         },
         {
           "rule": "dest_lag1_dr > 0.21",
           "feature": "dest_lag1_dr",
-          "weight": 0.01967
+          "weight": 0.02174
         },
         {
           "rule": "ao_roll30_dr > 0.22",
           "feature": "ao_roll30_dr",
-          "weight": 0.01927
+          "weight": 0.02137
         },
         {
           "rule": "te_DEST_HOUR > 0.23",
           "feature": "te_DEST_HOUR",
-          "weight": 0.01872
-        },
-        {
-          "rule": "tfm3_air_vs_roll7 > 0.01",
-          "feature": "tfm3_air_vs_roll7",
-          "weight": 0.01598
-        },
-        {
-          "rule": "ORIGIN=BOS",
-          "feature": "ORIGIN",
-          "weight": 0.014
+          "weight": 0.01765
         },
         {
           "rule": "air_lag1_cancel > 0.02",
           "feature": "air_lag1_cancel",
-          "weight": 0.01335
+          "weight": 0.017
+        },
+        {
+          "rule": "tfm3_air_vs_roll7 > 0.01",
+          "feature": "tfm3_air_vs_roll7",
+          "weight": 0.01673
         },
         {
           "rule": "us_roll7_cancel > 0.02",
           "feature": "us_roll7_cancel",
-          "weight": -0.01325
+          "weight": -0.01645
         },
         {
           "rule": "te_AIRLINE_FLNUM > 0.20",
           "feature": "te_AIRLINE_FLNUM",
-          "weight": 0.01204
+          "weight": 0.01373
         },
         {
           "rule": "orig_lag1_cancel > 0.02",
           "feature": "orig_lag1_cancel",
-          "weight": 0.01128
+          "weight": 0.01305
         },
         {
-          "rule": "tfm3_air_q50 > 0.21",
-          "feature": "tfm3_air_q50",
-          "weight": 0.01049
+          "rule": "ORIGIN=BOS",
+          "feature": "ORIGIN",
+          "weight": 0.0119
+        },
+        {
+          "rule": "orig_fracdiff > 0.08",
+          "feature": "orig_fracdiff",
+          "weight": 0.01172
         }
       ],
       "lime_lr_top12": [
         {
           "rule": "aux_delay_huber > -1.50",
           "feature": "aux_delay_huber",
-          "weight": 0.08524
+          "weight": 0.05667
         },
         {
           "rule": "ORIGIN=BOS",
           "feature": "ORIGIN",
-          "weight": 0.05343
+          "weight": 0.05278
+        },
+        {
+          "rule": "aux_delay_q82 > 22.13",
+          "feature": "aux_delay_q82",
+          "weight": 0.04853
         },
         {
           "rule": "te_AIRLINE_HOUR > 0.22",
           "feature": "te_AIRLINE_HOUR",
-          "weight": 0.05015
+          "weight": 0.0444
         },
         {
           "rule": "in_xmas_ny <= 0.00",
           "feature": "in_xmas_ny",
-          "weight": -0.04654
-        },
-        {
-          "rule": "AIRLINE_CODE=B6",
-          "feature": "AIRLINE_CODE",
-          "weight": -0.04019
+          "weight": -0.04072
         },
         {
           "rule": "orig_fracdiff > 0.08",
           "feature": "orig_fracdiff",
-          "weight": 0.03991
+          "weight": 0.04027
         },
         {
-          "rule": "us_roll7_dr > 0.22",
-          "feature": "us_roll7_dr",
-          "weight": -0.03818
+          "rule": "AIRLINE_CODE=B6",
+          "feature": "AIRLINE_CODE",
+          "weight": -0.03742
         },
         {
           "rule": "te_DEST_HOUR > 0.23",
           "feature": "te_DEST_HOUR",
-          "weight": 0.03737
+          "weight": 0.03706
+        },
+        {
+          "rule": "us_roll7_dr > 0.22",
+          "feature": "us_roll7_dr",
+          "weight": -0.03677
         },
         {
           "rule": "te_AIRLINE_ORIGIN > 0.21",
           "feature": "te_AIRLINE_ORIGIN",
-          "weight": 0.0363
-        },
-        {
-          "rule": "tfm3_orig_q50 > 0.21",
-          "feature": "tfm3_orig_q50",
-          "weight": 0.02986
+          "weight": 0.03495
         },
         {
           "rule": "orig_lag1_dr > 0.21",
           "feature": "orig_lag1_dr",
-          "weight": -0.02911
+          "weight": -0.02906
         },
         {
           "rule": "ao_roll30_dr > 0.22",
           "feature": "ao_roll30_dr",
-          "weight": 0.0284
+          "weight": 0.02654
         }
       ],
-      "lime_xgb_r2": 0.5928,
-      "lime_lr_r2": 0.4294,
+      "lime_xgb_r2": 0.5801,
+      "lime_lr_r2": 0.3843,
       "shap_lime_sign_agreement": "11/12",
-      "shap_xgb_vs_lr_cosine": 0.8017
+      "shap_xgb_vs_lr_cosine": 0.8374
     },
     "TN": {
       "flight_info": {
@@ -1517,234 +1517,234 @@
         {
           "feature": "aux_delay_q82",
           "value": 0.5615,
-          "shap": -0.49443
-        },
-        {
-          "feature": "aux_delay_huber",
-          "value": -8.2053,
-          "shap": -0.30079
+          "shap": -0.66614
         },
         {
           "feature": "te_DEST_HOUR",
           "value": 0.0888,
-          "shap": -0.17498
+          "shap": -0.16619
         },
         {
-          "feature": "te_ORIGIN_HOUR",
-          "value": 0.088,
-          "shap": -0.09558
-        },
-        {
-          "feature": "te_AIRLINE_HOUR",
-          "value": 0.0751,
-          "shap": -0.07281
+          "feature": "aux_delay_huber",
+          "value": -8.2053,
+          "shap": -0.15692
         },
         {
           "feature": "dest_lag1_dr",
           "value": 0.0903,
-          "shap": -0.06388
-        },
-        {
-          "feature": "te_AIRLINE_FLNUM",
-          "value": 0.1141,
-          "shap": -0.06258
-        },
-        {
-          "feature": "route_roll30_dr",
-          "value": 0.299,
-          "shap": 0.04149
+          "shap": -0.09512
         },
         {
           "feature": "ORIGIN",
           "value": "DEN",
-          "shap": -0.03587
+          "shap": -0.07638
         },
         {
-          "feature": "AIRLINE_CODE",
-          "value": "DL",
-          "shap": 0.03566
+          "feature": "te_AIRLINE_HOUR",
+          "value": 0.0751,
+          "shap": -0.07053
+        },
+        {
+          "feature": "te_AIRLINE_FLNUM",
+          "value": 0.1141,
+          "shap": -0.06845
+        },
+        {
+          "feature": "te_ORIGIN_HOUR",
+          "value": 0.088,
+          "shap": -0.06196
+        },
+        {
+          "feature": "air_lag1_cancel",
+          "value": 0.0016,
+          "shap": -0.05408
+        },
+        {
+          "feature": "f_year_cos3",
+          "value": 0.8833,
+          "shap": -0.05345
         }
       ],
       "shap_lr_top10": [
         {
           "feature": "ORIGIN",
           "value": "DEN",
-          "shap": -0.28169
+          "shap": -0.2841
         },
         {
           "feature": "te_AIRLINE_HOUR",
           "value": 0.0751,
-          "shap": -0.23216
+          "shap": -0.2097
         },
         {
           "feature": "te_DEST_HOUR",
           "value": 0.0888,
-          "shap": -0.19497
+          "shap": -0.18806
         },
         {
-          "feature": "aux_delay_huber",
-          "value": -8.2053,
-          "shap": -0.14129
-        },
-        {
-          "feature": "orig_fracdiff",
-          "value": -0.0297,
-          "shap": -0.13603
+          "feature": "aux_delay_q82",
+          "value": 0.5615,
+          "shap": -0.14411
         },
         {
           "feature": "orig_sched_day",
           "value": 78.0,
-          "shap": 0.13339
+          "shap": 0.13459
+        },
+        {
+          "feature": "orig_fracdiff",
+          "value": -0.0297,
+          "shap": -0.13386
         },
         {
           "feature": "dest_sched_day",
           "value": 102.0,
-          "shap": 0.13107
-        },
-        {
-          "feature": "te_ORIGIN_HOUR",
-          "value": 0.088,
-          "shap": -0.10243
+          "shap": 0.11852
         },
         {
           "feature": "dep_hour",
           "value": 5.0,
-          "shap": 0.09034
+          "shap": 0.09874
         },
         {
-          "feature": "dest_lag1_dr",
-          "value": 0.0903,
-          "shap": -0.08199
+          "feature": "aux_delay_huber",
+          "value": -8.2053,
+          "shap": -0.09601
+        },
+        {
+          "feature": "te_ORIGIN_HOUR",
+          "value": 0.088,
+          "shap": -0.08046
         }
       ],
       "lime_xgb_top12": [
         {
-          "rule": "aux_delay_q82 <= 5.72",
+          "rule": "aux_delay_q82 <= 4.46",
           "feature": "aux_delay_q82",
-          "weight": -0.05901
-        },
-        {
-          "rule": "-8.92 < aux_delay_huber <= -5.63",
-          "feature": "aux_delay_huber",
-          "weight": -0.02998
-        },
-        {
-          "rule": "te_DEST_HOUR <= 0.13",
-          "feature": "te_DEST_HOUR",
-          "weight": -0.01638
+          "weight": -0.0911
         },
         {
           "rule": "DEST=ATL",
           "feature": "DEST",
-          "weight": 0.01537
+          "weight": 0.01801
+        },
+        {
+          "rule": "-8.92 < aux_delay_huber <= -5.63",
+          "feature": "aux_delay_huber",
+          "weight": -0.01629
+        },
+        {
+          "rule": "te_DEST_HOUR <= 0.13",
+          "feature": "te_DEST_HOUR",
+          "weight": -0.01396
         },
         {
           "rule": "dest_lag1_dr <= 0.13",
           "feature": "dest_lag1_dr",
-          "weight": -0.01004
-        },
-        {
-          "rule": "te_AIRLINE_FLNUM <= 0.15",
-          "feature": "te_AIRLINE_FLNUM",
-          "weight": -0.00955
-        },
-        {
-          "rule": "te_ORIGIN_HOUR <= 0.13",
-          "feature": "te_ORIGIN_HOUR",
-          "weight": -0.00884
-        },
-        {
-          "rule": "0.17 < ao_roll30_dr <= 0.22",
-          "feature": "ao_roll30_dr",
-          "weight": 0.00815
+          "weight": -0.01197
         },
         {
           "rule": "route_roll30_dr > 0.22",
           "feature": "route_roll30_dr",
-          "weight": 0.00808
+          "weight": 0.01147
         },
         {
-          "rule": "AIRLINE_CODE=DL",
-          "feature": "AIRLINE_CODE",
-          "weight": 0.0077
+          "rule": "te_AIRLINE_FLNUM <= 0.15",
+          "feature": "te_AIRLINE_FLNUM",
+          "weight": -0.0104
         },
         {
           "rule": "orig_fracdiff <= 0.01",
           "feature": "orig_fracdiff",
-          "weight": -0.00706
+          "weight": -0.00908
         },
         {
-          "rule": "in_xmas_ny <= 0.00",
-          "feature": "in_xmas_ny",
-          "weight": -0.00684
+          "rule": "tfm3_orig_vs_roll7 <= -0.04",
+          "feature": "tfm3_orig_vs_roll7",
+          "weight": -0.00846
+        },
+        {
+          "rule": "dest_lag7_dr <= 0.13",
+          "feature": "dest_lag7_dr",
+          "weight": -0.00657
+        },
+        {
+          "rule": "0.11 < tfm3_air_q50 <= 0.15",
+          "feature": "tfm3_air_q50",
+          "weight": 0.00631
+        },
+        {
+          "rule": "tfm3_air_q20 <= 0.07",
+          "feature": "tfm3_air_q20",
+          "weight": -0.00559
         }
       ],
       "lime_lr_top12": [
         {
           "rule": "in_xmas_ny <= 0.00",
           "feature": "in_xmas_ny",
-          "weight": -0.05642
+          "weight": -0.05887
         },
         {
           "rule": "ORIGIN=DEN",
           "feature": "ORIGIN",
-          "weight": -0.03719
+          "weight": -0.04194
         },
         {
           "rule": "te_DEST_HOUR <= 0.13",
           "feature": "te_DEST_HOUR",
-          "weight": -0.03198
+          "weight": -0.03187
         },
         {
           "rule": "orig_fracdiff <= 0.01",
           "feature": "orig_fracdiff",
-          "weight": -0.03076
-        },
-        {
-          "rule": "te_AIRLINE_HOUR <= 0.13",
-          "feature": "te_AIRLINE_HOUR",
-          "weight": -0.02966
-        },
-        {
-          "rule": "orig_spec_entropy <= 0.82",
-          "feature": "orig_spec_entropy",
-          "weight": -0.02894
+          "weight": -0.03015
         },
         {
           "rule": "orig_sched_day > 53.00",
           "feature": "orig_sched_day",
-          "weight": 0.02862
+          "weight": 0.02986
         },
         {
-          "rule": "-8.92 < aux_delay_huber <= -5.63",
-          "feature": "aux_delay_huber",
-          "weight": -0.02685
+          "rule": "te_AIRLINE_HOUR <= 0.13",
+          "feature": "te_AIRLINE_HOUR",
+          "weight": -0.02808
         },
         {
-          "rule": "tfm3_orig_q50 > 0.21",
-          "feature": "tfm3_orig_q50",
-          "weight": 0.0256
+          "rule": "orig_spec_entropy <= 0.82",
+          "feature": "orig_spec_entropy",
+          "weight": -0.02597
+        },
+        {
+          "rule": "aux_delay_q82 <= 4.46",
+          "feature": "aux_delay_q82",
+          "weight": -0.02569
         },
         {
           "rule": "air_sched_day > 271.00",
           "feature": "air_sched_day",
-          "weight": 0.02329
+          "weight": 0.02563
         },
         {
-          "rule": "dest_sched_day > 52.00",
-          "feature": "dest_sched_day",
-          "weight": 0.01686
+          "rule": "tfm3_orig_q50 > 0.21",
+          "feature": "tfm3_orig_q50",
+          "weight": 0.02473
         },
         {
-          "rule": "dest_lag1_dr <= 0.13",
-          "feature": "dest_lag1_dr",
-          "weight": -0.01606
+          "rule": "-8.92 < aux_delay_huber <= -5.63",
+          "feature": "aux_delay_huber",
+          "weight": -0.01795
+        },
+        {
+          "rule": "dep_hour <= 9.00",
+          "feature": "dep_hour",
+          "weight": 0.0151
         }
       ],
-      "lime_xgb_r2": 0.2742,
-      "lime_lr_r2": 0.1949,
-      "shap_lime_sign_agreement": "12/12",
-      "shap_xgb_vs_lr_cosine": 0.4365
+      "lime_xgb_r2": 0.3738,
+      "lime_lr_r2": 0.2082,
+      "shap_lime_sign_agreement": "11/12",
+      "shap_xgb_vs_lr_cosine": 0.5251
     },
     "FP": {
       "flight_info": {
@@ -1763,185 +1763,190 @@
       },
       "shap_xgb_top10": [
         {
-          "feature": "aux_delay_huber",
-          "value": 25.1302,
-          "shap": 0.83471
-        },
-        {
           "feature": "aux_delay_q82",
           "value": 81.4692,
-          "shap": 0.47813
+          "shap": 0.7884
         },
         {
-          "feature": "tfm3_air_q50",
-          "value": 0.502,
-          "shap": 0.124
-        },
-        {
-          "feature": "tfm3_air_q20",
-          "value": 0.3656,
-          "shap": 0.11766
+          "feature": "aux_delay_huber",
+          "value": 25.1302,
+          "shap": 0.69517
         },
         {
           "feature": "ao_roll30_dr",
           "value": 0.3412,
-          "shap": 0.11243
+          "shap": 0.12311
+        },
+        {
+          "feature": "tfm3_air_q20",
+          "value": 0.3656,
+          "shap": 0.11795
         },
         {
           "feature": "DEST",
           "value": "ATL",
-          "shap": 0.08418
+          "shap": 0.10872
         },
         {
           "feature": "tfm3_air_vs_roll7",
           "value": 0.0253,
-          "shap": 0.08151
+          "shap": 0.08901
         },
         {
           "feature": "dest_lag1_dr",
           "value": 0.3557,
-          "shap": 0.07954
-        },
-        {
-          "feature": "te_DEST_HOUR",
-          "value": 0.2618,
-          "shap": 0.07733
+          "shap": 0.07501
         },
         {
           "feature": "air_lag1_cancel",
           "value": 0.0864,
-          "shap": 0.07275
+          "shap": 0.07486
+        },
+        {
+          "feature": "te_DEST_HOUR",
+          "value": 0.2618,
+          "shap": 0.06559
+        },
+        {
+          "feature": "orig_lag1_cancel",
+          "value": 0.0743,
+          "shap": 0.06521
         }
       ],
       "shap_lr_top10": [
         {
           "feature": "aux_delay_huber",
           "value": 25.1302,
-          "shap": 1.22074
+          "shap": 0.82957
         },
         {
-          "feature": "te_AIRLINE_HOUR",
-          "value": 0.3554,
-          "shap": 0.38813
+          "feature": "aux_delay_q82",
+          "value": 81.4692,
+          "shap": 0.64128
         },
         {
           "feature": "AIRLINE_CODE",
           "value": "B6",
-          "shap": -0.37284
+          "shap": -0.37944
+        },
+        {
+          "feature": "te_AIRLINE_HOUR",
+          "value": 0.3554,
+          "shap": 0.35058
         },
         {
           "feature": "us_roll7_dr",
           "value": 0.2874,
-          "shap": -0.29371
+          "shap": -0.28793
         },
         {
           "feature": "orig_lag1_dr",
           "value": 0.3697,
-          "shap": -0.26328
+          "shap": -0.2508
         },
         {
           "feature": "te_AIRLINE_ORIGIN",
           "value": 0.2751,
-          "shap": 0.24921
-        },
-        {
-          "feature": "tfm3_orig_q50",
-          "value": 0.3128,
-          "shap": 0.18974
-        },
-        {
-          "feature": "ao_roll30_dr",
-          "value": 0.3412,
-          "shap": 0.18858
-        },
-        {
-          "feature": "te_DEST_HOUR",
-          "value": 0.2618,
-          "shap": 0.17673
+          "shap": 0.24079
         },
         {
           "feature": "air_roll14_dr",
           "value": 0.4285,
-          "shap": 0.17393
+          "shap": 0.18356
+        },
+        {
+          "feature": "ao_roll30_dr",
+          "value": 0.3412,
+          "shap": 0.17997
+        },
+        {
+          "feature": "tfm3_orig_q50",
+          "value": 0.3128,
+          "shap": 0.17402
         }
       ],
       "lime_xgb_top12": [
         {
+          "rule": "aux_delay_q82 > 22.13",
+          "feature": "aux_delay_q82",
+          "weight": 0.0984
+        },
+        {
           "rule": "aux_delay_huber > -1.50",
           "feature": "aux_delay_huber",
-          "weight": 0.08438
-        },
-        {
-          "rule": "aux_delay_q82 > 20.60",
-          "feature": "aux_delay_q82",
-          "weight": 0.05202
-        },
-        {
-          "rule": "te_DEST_HOUR > 0.23",
-          "feature": "te_DEST_HOUR",
-          "weight": 0.0228
-        },
-        {
-          "rule": "ORIGIN=LGA",
-          "feature": "ORIGIN",
-          "weight": 0.02218
-        },
-        {
-          "rule": "dest_lag1_dr > 0.21",
-          "feature": "dest_lag1_dr",
-          "weight": 0.01913
+          "weight": 0.0495
         },
         {
           "rule": "ao_roll30_dr > 0.22",
           "feature": "ao_roll30_dr",
-          "weight": 0.01766
+          "weight": 0.02178
+        },
+        {
+          "rule": "dest_lag1_dr > 0.21",
+          "feature": "dest_lag1_dr",
+          "weight": 0.0199
         },
         {
           "rule": "tfm3_air_vs_roll7 > 0.01",
           "feature": "tfm3_air_vs_roll7",
-          "weight": 0.0176
+          "weight": 0.0185
         },
         {
-          "rule": "air_lag1_cancel > 0.02",
-          "feature": "air_lag1_cancel",
-          "weight": 0.01557
-        },
-        {
-          "rule": "tfm3_air_q50 > 0.21",
-          "feature": "tfm3_air_q50",
-          "weight": 0.01444
+          "rule": "ORIGIN=LGA",
+          "feature": "ORIGIN",
+          "weight": 0.01832
         },
         {
           "rule": "orig_lag1_cancel > 0.02",
           "feature": "orig_lag1_cancel",
-          "weight": 0.01212
+          "weight": 0.0179
         },
         {
-          "rule": "DEST=ATL",
-          "feature": "DEST",
-          "weight": 0.01169
+          "rule": "te_DEST_HOUR > 0.23",
+          "feature": "te_DEST_HOUR",
+          "weight": 0.01775
+        },
+        {
+          "rule": "air_lag1_cancel > 0.02",
+          "feature": "air_lag1_cancel",
+          "weight": 0.0177
         },
         {
           "rule": "us_roll7_cancel > 0.02",
           "feature": "us_roll7_cancel",
-          "weight": -0.0107
+          "weight": -0.01479
+        },
+        {
+          "rule": "tfm3_dest_vs_roll7 > 0.01",
+          "feature": "tfm3_dest_vs_roll7",
+          "weight": 0.01228
+        },
+        {
+          "rule": "te_AIRLINE_ORIGIN > 0.21",
+          "feature": "te_AIRLINE_ORIGIN",
+          "weight": 0.011
         }
       ],
       "lime_lr_top12": [
         {
           "rule": "aux_delay_huber > -1.50",
           "feature": "aux_delay_huber",
-          "weight": 0.08894
+          "weight": 0.06026
+        },
+        {
+          "rule": "aux_delay_q82 > 22.13",
+          "feature": "aux_delay_q82",
+          "weight": 0.04879
+        },
+        {
+          "rule": "AIRLINE_CODE=B6",
+          "feature": "AIRLINE_CODE",
+          "weight": -0.04392
         },
         {
           "rule": "in_xmas_ny <= 0.00",
           "feature": "in_xmas_ny",
-          "weight": -0.04778
-        },
-        {
-          "rule": "te_AIRLINE_HOUR > 0.22",
-          "feature": "te_AIRLINE_HOUR",
-          "weight": 0.04412
+          "weight": -0.04385
         },
         {
           "rule": "us_roll7_dr > 0.22",
@@ -1949,50 +1954,45 @@
           "weight": -0.04339
         },
         {
-          "rule": "AIRLINE_CODE=B6",
-          "feature": "AIRLINE_CODE",
-          "weight": -0.04121
+          "rule": "te_AIRLINE_HOUR > 0.22",
+          "feature": "te_AIRLINE_HOUR",
+          "weight": 0.03932
         },
         {
           "rule": "te_DEST_HOUR > 0.23",
           "feature": "te_DEST_HOUR",
-          "weight": 0.03866
+          "weight": 0.03802
         },
         {
           "rule": "te_AIRLINE_ORIGIN > 0.21",
           "feature": "te_AIRLINE_ORIGIN",
-          "weight": 0.03694
+          "weight": 0.03499
         },
         {
           "rule": "orig_fracdiff > 0.08",
           "feature": "orig_fracdiff",
-          "weight": 0.03561
+          "weight": 0.03482
         },
         {
           "rule": "ao_roll30_dr > 0.22",
           "feature": "ao_roll30_dr",
-          "weight": 0.02964
-        },
-        {
-          "rule": "dest_roll7_dr > 0.22",
-          "feature": "dest_roll7_dr",
-          "weight": 0.02955
+          "weight": 0.02953
         },
         {
           "rule": "orig_lag1_dr > 0.21",
           "feature": "orig_lag1_dr",
-          "weight": -0.02813
+          "weight": -0.0281
         },
         {
-          "rule": "air_sched_day <= 78.00",
-          "feature": "air_sched_day",
-          "weight": -0.02246
+          "rule": "dest_roll7_dr > 0.22",
+          "feature": "dest_roll7_dr",
+          "weight": 0.0271
         }
       ],
-      "lime_xgb_r2": 0.6032,
-      "lime_lr_r2": 0.4556,
+      "lime_xgb_r2": 0.5722,
+      "lime_lr_r2": 0.4296,
       "shap_lime_sign_agreement": "12/12",
-      "shap_xgb_vs_lr_cosine": 0.8074
+      "shap_xgb_vs_lr_cosine": 0.8247
     },
     "FN": {
       "flight_info": {
@@ -2013,234 +2013,234 @@
         {
           "feature": "aux_delay_q82",
           "value": 5.828,
-          "shap": -0.21545
-        },
-        {
-          "feature": "aux_delay_huber",
-          "value": -6.5934,
-          "shap": -0.18929
+          "shap": -0.3607
         },
         {
           "feature": "te_DEST_HOUR",
           "value": 0.1063,
-          "shap": -0.17334
+          "shap": -0.17464
+        },
+        {
+          "feature": "aux_delay_huber",
+          "value": -6.5934,
+          "shap": -0.13569
         },
         {
           "feature": "AIRLINE_CODE",
           "value": "UA",
-          "shap": -0.11489
-        },
-        {
-          "feature": "te_ORIGIN_HOUR",
-          "value": 0.1007,
-          "shap": -0.07263
-        },
-        {
-          "feature": "te_AIRLINE_FLNUM",
-          "value": 0.2224,
-          "shap": 0.06467
+          "shap": -0.13491
         },
         {
           "feature": "ao_roll30_dr",
           "value": 0.2995,
-          "shap": 0.06259
-        },
-        {
-          "feature": "tfm3_air_vs_roll7",
-          "value": -0.053,
-          "shap": -0.0569
+          "shap": 0.07948
         },
         {
           "feature": "ORIGIN",
           "value": "DEN",
-          "shap": -0.04975
+          "shap": -0.06601
+        },
+        {
+          "feature": "te_AIRLINE_FLNUM",
+          "value": 0.2224,
+          "shap": 0.05793
+        },
+        {
+          "feature": "tfm3_air_vs_roll7",
+          "value": -0.053,
+          "shap": -0.05559
         },
         {
           "feature": "f_year_cos3",
           "value": 0.9063,
-          "shap": -0.03673
+          "shap": -0.0531
+        },
+        {
+          "feature": "te_ORIGIN_HOUR",
+          "value": 0.1007,
+          "shap": -0.04995
         }
       ],
       "shap_lr_top10": [
         {
           "feature": "ORIGIN",
           "value": "DEN",
-          "shap": -0.28169
-        },
-        {
-          "feature": "te_AIRLINE_HOUR",
-          "value": 0.0951,
-          "shap": -0.18797
+          "shap": -0.2841
         },
         {
           "feature": "orig_sched_day",
           "value": 89.0,
-          "shap": 0.1683
+          "shap": 0.16981
+        },
+        {
+          "feature": "te_AIRLINE_HOUR",
+          "value": 0.0951,
+          "shap": -0.16978
         },
         {
           "feature": "te_DEST_HOUR",
           "value": 0.1063,
-          "shap": -0.15722
+          "shap": -0.15164
         },
         {
           "feature": "ao_roll30_dr",
           "value": 0.2995,
-          "shap": 0.13941
+          "shap": 0.13304
         },
         {
           "feature": "AIRLINE_CODE",
           "value": "UA",
-          "shap": -0.10696
+          "shap": -0.10003
         },
         {
           "feature": "te_AIRLINE_ORIGIN",
           "value": 0.2165,
-          "shap": 0.09699
+          "shap": 0.09371
         },
         {
-          "feature": "te_ORIGIN_HOUR",
-          "value": 0.1007,
-          "shap": -0.08816
+          "feature": "aux_delay_q82",
+          "value": 5.828,
+          "shap": -0.09299
         },
         {
           "feature": "dep_hour",
           "value": 6.0,
-          "shap": 0.07918
+          "shap": 0.08654
         },
         {
           "feature": "tfm3_orig_q50",
           "value": 0.2273,
-          "shap": 0.0788
+          "shap": 0.07227
         }
       ],
       "lime_xgb_top12": [
         {
+          "rule": "4.46 < aux_delay_q82 <= 11.45",
+          "feature": "aux_delay_q82",
+          "weight": -0.03223
+        },
+        {
           "rule": "-8.92 < aux_delay_huber <= -5.63",
           "feature": "aux_delay_huber",
-          "weight": -0.03349
-        },
-        {
-          "rule": "te_DEST_HOUR <= 0.13",
-          "feature": "te_DEST_HOUR",
-          "weight": -0.01827
-        },
-        {
-          "rule": "DEST=EWR",
-          "feature": "DEST",
-          "weight": 0.01726
-        },
-        {
-          "rule": "ao_roll30_dr > 0.22",
-          "feature": "ao_roll30_dr",
-          "weight": 0.01372
-        },
-        {
-          "rule": "5.72 < aux_delay_q82 <= 11.75",
-          "feature": "aux_delay_q82",
-          "weight": -0.01303
+          "weight": -0.02405
         },
         {
           "rule": "AIRLINE_CODE=UA",
           "feature": "AIRLINE_CODE",
-          "weight": -0.0125
+          "weight": -0.01446
+        },
+        {
+          "rule": "ao_roll30_dr > 0.22",
+          "feature": "ao_roll30_dr",
+          "weight": 0.01435
+        },
+        {
+          "rule": "te_DEST_HOUR <= 0.13",
+          "feature": "te_DEST_HOUR",
+          "weight": -0.01276
+        },
+        {
+          "rule": "DEST=EWR",
+          "feature": "DEST",
+          "weight": 0.01142
         },
         {
           "rule": "tfm3_air_vs_roll7 <= -0.03",
           "feature": "tfm3_air_vs_roll7",
-          "weight": -0.0105
+          "weight": -0.01125
         },
         {
-          "rule": "te_ORIGIN_HOUR <= 0.13",
-          "feature": "te_ORIGIN_HOUR",
-          "weight": -0.00959
-        },
-        {
-          "rule": "us_fracdiff <= 0.01",
-          "feature": "us_fracdiff",
-          "weight": -0.00904
+          "rule": "ORIGIN=DEN",
+          "feature": "ORIGIN",
+          "weight": -0.01001
         },
         {
           "rule": "te_AIRLINE_FLNUM > 0.20",
           "feature": "te_AIRLINE_FLNUM",
-          "weight": 0.00836
+          "weight": 0.0098
+        },
+        {
+          "rule": "0.01 < air_lag1_cancel <= 0.02",
+          "feature": "air_lag1_cancel",
+          "weight": -0.00965
+        },
+        {
+          "rule": "te_AIRLINE_ORIGIN > 0.21",
+          "feature": "te_AIRLINE_ORIGIN",
+          "weight": 0.00884
         },
         {
           "rule": "f_year_cos3 > 0.70",
           "feature": "f_year_cos3",
-          "weight": -0.00831
-        },
-        {
-          "rule": "0.13 < dest_lag1_dr <= 0.17",
-          "feature": "dest_lag1_dr",
-          "weight": -0.00706
+          "weight": -0.00852
         }
       ],
       "lime_lr_top12": [
         {
           "rule": "ORIGIN=DEN",
           "feature": "ORIGIN",
-          "weight": -0.03803
+          "weight": -0.04069
         },
         {
           "rule": "in_xmas_ny <= 0.00",
           "feature": "in_xmas_ny",
-          "weight": -0.03709
+          "weight": -0.03611
         },
         {
           "rule": "te_DEST_HOUR <= 0.13",
           "feature": "te_DEST_HOUR",
-          "weight": -0.03532
+          "weight": -0.03557
         },
         {
           "rule": "te_AIRLINE_HOUR <= 0.13",
           "feature": "te_AIRLINE_HOUR",
-          "weight": -0.03138
-        },
-        {
-          "rule": "-8.92 < aux_delay_huber <= -5.63",
-          "feature": "aux_delay_huber",
-          "weight": -0.03072
+          "weight": -0.02942
         },
         {
           "rule": "te_AIRLINE_ORIGIN > 0.21",
           "feature": "te_AIRLINE_ORIGIN",
-          "weight": 0.02619
-        },
-        {
-          "rule": "tfm3_orig_q50 > 0.21",
-          "feature": "tfm3_orig_q50",
-          "weight": 0.02553
-        },
-        {
-          "rule": "ao_roll30_dr > 0.22",
-          "feature": "ao_roll30_dr",
-          "weight": 0.02452
+          "weight": 0.02498
         },
         {
           "rule": "orig_sched_day > 53.00",
           "feature": "orig_sched_day",
-          "weight": 0.02431
+          "weight": 0.02439
+        },
+        {
+          "rule": "ao_roll30_dr > 0.22",
+          "feature": "ao_roll30_dr",
+          "weight": 0.02367
+        },
+        {
+          "rule": "-8.92 < aux_delay_huber <= -5.63",
+          "feature": "aux_delay_huber",
+          "weight": -0.02324
+        },
+        {
+          "rule": "tfm3_orig_q50 > 0.21",
+          "feature": "tfm3_orig_q50",
+          "weight": 0.02268
+        },
+        {
+          "rule": "4.46 < aux_delay_q82 <= 11.45",
+          "feature": "aux_delay_q82",
+          "weight": -0.01878
         },
         {
           "rule": "orig_spec_entropy <= 0.82",
           "feature": "orig_spec_entropy",
-          "weight": -0.01834
-        },
-        {
-          "rule": "te_ORIGIN_HOUR <= 0.13",
-          "feature": "te_ORIGIN_HOUR",
-          "weight": -0.01677
+          "weight": -0.01748
         },
         {
           "rule": "AIRLINE_CODE=UA",
           "feature": "AIRLINE_CODE",
-          "weight": -0.01614
+          "weight": -0.01543
         }
       ],
-      "lime_xgb_r2": 0.1342,
-      "lime_lr_r2": 0.1728,
-      "shap_lime_sign_agreement": "12/12",
-      "shap_xgb_vs_lr_cosine": 0.5382
+      "lime_xgb_r2": 0.1176,
+      "lime_lr_r2": 0.1738,
+      "shap_lime_sign_agreement": "11/12",
+      "shap_xgb_vs_lr_cosine": 0.5618
     }
   },
   "error_analysis": {
@@ -7018,7 +7018,7 @@
       "median_psi": 0.176,
       "max_psi": 9.203,
       "max_psi_feature": "vonmises_summer_peak",
-      "psi_vs_shap_spearman": 0.201
+      "psi_vs_shap_spearman": 0.228
     },
     "drift_all_features": [
       {
@@ -7028,7 +7028,7 @@
         "ks_stat": 0.7814,
         "ks_pvalue": 0.0,
         "severity": "Сильный (>=0.25)",
-        "xgb_mean_abs_shap": 0.01823,
+        "xgb_mean_abs_shap": 0.01635,
         "train_mean": 0.2236,
         "holdout_mean": 0.8083
       },
@@ -7039,7 +7039,7 @@
         "ks_stat": 0.6776,
         "ks_pvalue": 0.0,
         "severity": "Сильный (>=0.25)",
-        "xgb_mean_abs_shap": 0.01589,
+        "xgb_mean_abs_shap": 0.03253,
         "train_mean": 0.1783,
         "holdout_mean": 0.2671
       },
@@ -7050,7 +7050,7 @@
         "ks_stat": 0.4515,
         "ks_pvalue": 0.0,
         "severity": "Сильный (>=0.25)",
-        "xgb_mean_abs_shap": 0.01658,
+        "xgb_mean_abs_shap": 0.00792,
         "train_mean": 0.1662,
         "holdout_mean": 0.2239
       },
@@ -7061,7 +7061,7 @@
         "ks_stat": 0.6084,
         "ks_pvalue": 0.0,
         "severity": "Сильный (>=0.25)",
-        "xgb_mean_abs_shap": 0.02543,
+        "xgb_mean_abs_shap": 0.02897,
         "train_mean": 0.076,
         "holdout_mean": 0.1099
       },
@@ -7072,7 +7072,7 @@
         "ks_stat": 0.3042,
         "ks_pvalue": 0.0,
         "severity": "Сильный (>=0.25)",
-        "xgb_mean_abs_shap": 0.01698,
+        "xgb_mean_abs_shap": 0.02174,
         "train_mean": 0.0229,
         "holdout_mean": 0.0215
       },
@@ -7083,7 +7083,7 @@
         "ks_stat": 0.4603,
         "ks_pvalue": 0.0,
         "severity": "Сильный (>=0.25)",
-        "xgb_mean_abs_shap": 0.00448,
+        "xgb_mean_abs_shap": 0.00178,
         "train_mean": 0.1785,
         "holdout_mean": 0.2684
       },
@@ -7094,7 +7094,7 @@
         "ks_stat": 0.4554,
         "ks_pvalue": 0.0,
         "severity": "Сильный (>=0.25)",
-        "xgb_mean_abs_shap": 0.00201,
+        "xgb_mean_abs_shap": 0.00353,
         "train_mean": 34.2157,
         "holdout_mean": 59.8149
       },
@@ -7105,7 +7105,7 @@
         "ks_stat": 0.2918,
         "ks_pvalue": 0.0,
         "severity": "Сильный (>=0.25)",
-        "xgb_mean_abs_shap": 0.00476,
+        "xgb_mean_abs_shap": 0.00966,
         "train_mean": 0.0152,
         "holdout_mean": -0.4024
       },
@@ -7116,7 +7116,7 @@
         "ks_stat": 0.1929,
         "ks_pvalue": 3.74e-158,
         "severity": "Сильный (>=0.25)",
-        "xgb_mean_abs_shap": 0.00364,
+        "xgb_mean_abs_shap": 0.00592,
         "train_mean": 0.0015,
         "holdout_mean": 0.0013
       },
@@ -7127,7 +7127,7 @@
         "ks_stat": 0.4341,
         "ks_pvalue": 0.0,
         "severity": "Сильный (>=0.25)",
-        "xgb_mean_abs_shap": 0.00144,
+        "xgb_mean_abs_shap": 0.00219,
         "train_mean": 0.1802,
         "holdout_mean": 0.2569
       },
@@ -7138,7 +7138,7 @@
         "ks_stat": 0.2312,
         "ks_pvalue": 8.33e-228,
         "severity": "Сильный (>=0.25)",
-        "xgb_mean_abs_shap": 0.02122,
+        "xgb_mean_abs_shap": 0.01577,
         "train_mean": 0.0467,
         "holdout_mean": 0.0669
       },
@@ -7149,7 +7149,7 @@
         "ks_stat": 0.432,
         "ks_pvalue": 0.0,
         "severity": "Сильный (>=0.25)",
-        "xgb_mean_abs_shap": 0.00053,
+        "xgb_mean_abs_shap": 0.00083,
         "train_mean": 0.1803,
         "holdout_mean": 0.2544
       },
@@ -7160,7 +7160,7 @@
         "ks_stat": 0.48,
         "ks_pvalue": 0.0,
         "severity": "Сильный (>=0.25)",
-        "xgb_mean_abs_shap": 0.00401,
+        "xgb_mean_abs_shap": 0.00433,
         "train_mean": 29.193,
         "holdout_mean": 52.9095
       },
@@ -7171,7 +7171,7 @@
         "ks_stat": 0.3942,
         "ks_pvalue": 0.0,
         "severity": "Сильный (>=0.25)",
-        "xgb_mean_abs_shap": 0.04499,
+        "xgb_mean_abs_shap": 0.02731,
         "train_mean": 0.1667,
         "holdout_mean": 0.2425
       },
@@ -7182,7 +7182,7 @@
         "ks_stat": 0.3939,
         "ks_pvalue": 0.0,
         "severity": "Сильный (>=0.25)",
-        "xgb_mean_abs_shap": 0.00145,
+        "xgb_mean_abs_shap": 0.00271,
         "train_mean": 0.1786,
         "holdout_mean": 0.2612
       },
@@ -7193,7 +7193,7 @@
         "ks_stat": 0.4119,
         "ks_pvalue": 0.0,
         "severity": "Сильный (>=0.25)",
-        "xgb_mean_abs_shap": 0.00172,
+        "xgb_mean_abs_shap": 0.00449,
         "train_mean": 29.4647,
         "holdout_mean": 52.7399
       },
@@ -7204,7 +7204,7 @@
         "ks_stat": 0.3512,
         "ks_pvalue": 0.0,
         "severity": "Сильный (>=0.25)",
-        "xgb_mean_abs_shap": 0.02405,
+        "xgb_mean_abs_shap": 0.02548,
         "train_mean": 0.116,
         "holdout_mean": 0.1677
       },
@@ -7215,7 +7215,7 @@
         "ks_stat": 0.353,
         "ks_pvalue": 0.0,
         "severity": "Сильный (>=0.25)",
-        "xgb_mean_abs_shap": 0.06259,
+        "xgb_mean_abs_shap": 0.07023,
         "train_mean": 0.1811,
         "holdout_mean": 0.2556
       },
@@ -7226,7 +7226,7 @@
         "ks_stat": 0.343,
         "ks_pvalue": 0.0,
         "severity": "Сильный (>=0.25)",
-        "xgb_mean_abs_shap": 0.00083,
+        "xgb_mean_abs_shap": 0.00114,
         "train_mean": 0.1847,
         "holdout_mean": 0.2493
       },
@@ -7237,7 +7237,7 @@
         "ks_stat": 0.3078,
         "ks_pvalue": 0.0,
         "severity": "Сильный (>=0.25)",
-        "xgb_mean_abs_shap": 0.001,
+        "xgb_mean_abs_shap": 0.00217,
         "train_mean": 0.1814,
         "holdout_mean": 0.23
       },
@@ -7248,7 +7248,7 @@
         "ks_stat": 0.2479,
         "ks_pvalue": 2.23e-262,
         "severity": "Сильный (>=0.25)",
-        "xgb_mean_abs_shap": 0.00717,
+        "xgb_mean_abs_shap": 0.00903,
         "train_mean": 0.0033,
         "holdout_mean": 0.0031
       },
@@ -7259,7 +7259,7 @@
         "ks_stat": 0.2926,
         "ks_pvalue": 0.0,
         "severity": "Сильный (>=0.25)",
-        "xgb_mean_abs_shap": 0.04064,
+        "xgb_mean_abs_shap": 0.04373,
         "train_mean": 0.1808,
         "holdout_mean": 0.2255
       },
@@ -7270,7 +7270,7 @@
         "ks_stat": 0.2803,
         "ks_pvalue": 0.0,
         "severity": "Сильный (>=0.25)",
-        "xgb_mean_abs_shap": 0.01369,
+        "xgb_mean_abs_shap": 0.01525,
         "train_mean": 0.1836,
         "holdout_mean": 0.243
       },
@@ -7281,7 +7281,7 @@
         "ks_stat": 0.2824,
         "ks_pvalue": 0.0,
         "severity": "Сильный (>=0.25)",
-        "xgb_mean_abs_shap": 0.01597,
+        "xgb_mean_abs_shap": 0.0128,
         "train_mean": 0.1851,
         "holdout_mean": 0.2324
       },
@@ -7292,20 +7292,9 @@
         "ks_stat": 0.2682,
         "ks_pvalue": 8.56e-308,
         "severity": "Сильный (>=0.25)",
-        "xgb_mean_abs_shap": 0.02772,
+        "xgb_mean_abs_shap": 0.02795,
         "train_mean": 0.1807,
         "holdout_mean": 0.2298
-      },
-      {
-        "feature": "aux_delay_q82",
-        "family": "Aux-регрессоры (Huber/q82)",
-        "psi": 0.4352,
-        "ks_stat": 0.2671,
-        "ks_pvalue": 3.08e-305,
-        "severity": "Сильный (>=0.25)",
-        "xgb_mean_abs_shap": 0.25468,
-        "train_mean": 14.7033,
-        "holdout_mean": 27.1335
       },
       {
         "feature": "in_memorial_labor",
@@ -7314,7 +7303,7 @@
         "ks_stat": 0.04,
         "ks_pvalue": 3.65e-07,
         "severity": "Сильный (>=0.25)",
-        "xgb_mean_abs_shap": 0.0008,
+        "xgb_mean_abs_shap": 0.00066,
         "train_mean": 0.04,
         "holdout_mean": 0.0
       },
@@ -7325,7 +7314,7 @@
         "ks_stat": 0.2359,
         "ks_pvalue": 1.86e-237,
         "severity": "Сильный (>=0.25)",
-        "xgb_mean_abs_shap": 0.25915,
+        "xgb_mean_abs_shap": 0.16942,
         "train_mean": -4.7474,
         "holdout_mean": 0.0785
       },
@@ -7336,9 +7325,20 @@
         "ks_stat": 0.0394,
         "ks_pvalue": 5.79e-07,
         "severity": "Сильный (>=0.25)",
-        "xgb_mean_abs_shap": 0.00297,
+        "xgb_mean_abs_shap": 0.00291,
         "train_mean": 0.0394,
         "holdout_mean": 0.0
+      },
+      {
+        "feature": "aux_delay_q82",
+        "family": "Aux-регрессоры (Huber/q82)",
+        "psi": 0.4037,
+        "ks_stat": 0.2378,
+        "ks_pvalue": 2.93e-241,
+        "severity": "Сильный (>=0.25)",
+        "xgb_mean_abs_shap": 0.37265,
+        "train_mean": 15.4076,
+        "holdout_mean": 27.1335
       },
       {
         "feature": "AIRLINE_CODE",
@@ -7347,7 +7347,7 @@
         "ks_stat": null,
         "ks_pvalue": null,
         "severity": "Сильный (>=0.25)",
-        "xgb_mean_abs_shap": 0.05268,
+        "xgb_mean_abs_shap": 0.055,
         "train_mean": null,
         "holdout_mean": null
       },
@@ -7358,7 +7358,7 @@
         "ks_stat": 0.2078,
         "ks_pvalue": 8.12e-184,
         "severity": "Сильный (>=0.25)",
-        "xgb_mean_abs_shap": 0.00197,
+        "xgb_mean_abs_shap": 0.00406,
         "train_mean": 0.0213,
         "holdout_mean": 0.021
       },
@@ -7369,7 +7369,7 @@
         "ks_stat": 0.1902,
         "ks_pvalue": 7.99e-154,
         "severity": "Сильный (>=0.25)",
-        "xgb_mean_abs_shap": 0.00421,
+        "xgb_mean_abs_shap": 0.00906,
         "train_mean": 190.9522,
         "holdout_mean": 231.8769
       },
@@ -7380,7 +7380,7 @@
         "ks_stat": 0.1649,
         "ks_pvalue": 2.17e-115,
         "severity": "Сильный (>=0.25)",
-        "xgb_mean_abs_shap": 0.00122,
+        "xgb_mean_abs_shap": 0.00211,
         "train_mean": 0.0565,
         "holdout_mean": 0.0625
       },
@@ -7391,7 +7391,7 @@
         "ks_stat": 0.1822,
         "ks_pvalue": 4.75e-138,
         "severity": "Умеренный (0.10–0.25)",
-        "xgb_mean_abs_shap": 0.02264,
+        "xgb_mean_abs_shap": 0.02945,
         "train_mean": -0.0136,
         "holdout_mean": -0.0389
       },
@@ -7402,7 +7402,7 @@
         "ks_stat": 0.196,
         "ks_pvalue": 5.86e-160,
         "severity": "Умеренный (0.10–0.25)",
-        "xgb_mean_abs_shap": 0.04293,
+        "xgb_mean_abs_shap": 0.04395,
         "train_mean": -0.0117,
         "holdout_mean": -0.0232
       },
@@ -7413,7 +7413,7 @@
         "ks_stat": 0.179,
         "ks_pvalue": 4.63e-136,
         "severity": "Умеренный (0.10–0.25)",
-        "xgb_mean_abs_shap": 0.00802,
+        "xgb_mean_abs_shap": 0.00804,
         "train_mean": 0.1834,
         "holdout_mean": 0.2063
       },
@@ -7424,7 +7424,7 @@
         "ks_stat": 0.1826,
         "ks_pvalue": 9.66e-142,
         "severity": "Умеренный (0.10–0.25)",
-        "xgb_mean_abs_shap": 0.00131,
+        "xgb_mean_abs_shap": 0.00184,
         "train_mean": 0.051,
         "holdout_mean": 0.0579
       },
@@ -7435,7 +7435,7 @@
         "ks_stat": null,
         "ks_pvalue": null,
         "severity": "Умеренный (0.10–0.25)",
-        "xgb_mean_abs_shap": 0.02926,
+        "xgb_mean_abs_shap": 0.04077,
         "train_mean": null,
         "holdout_mean": null
       },
@@ -7446,7 +7446,7 @@
         "ks_stat": 0.1656,
         "ks_pvalue": 2.03e-116,
         "severity": "Умеренный (0.10–0.25)",
-        "xgb_mean_abs_shap": 0.02009,
+        "xgb_mean_abs_shap": 0.01994,
         "train_mean": 0.0473,
         "holdout_mean": 0.0641
       },
@@ -7457,7 +7457,7 @@
         "ks_stat": null,
         "ks_pvalue": null,
         "severity": "Умеренный (0.10–0.25)",
-        "xgb_mean_abs_shap": 0.04028,
+        "xgb_mean_abs_shap": 0.03851,
         "train_mean": null,
         "holdout_mean": null
       },
@@ -7468,7 +7468,7 @@
         "ks_stat": 0.1489,
         "ks_pvalue": 3.89e-94,
         "severity": "Умеренный (0.10–0.25)",
-        "xgb_mean_abs_shap": 0.00152,
+        "xgb_mean_abs_shap": 0.00225,
         "train_mean": 0.0031,
         "holdout_mean": 0.0036
       },
@@ -7479,7 +7479,7 @@
         "ks_stat": 0.1344,
         "ks_pvalue": 4.48e-75,
         "severity": "Умеренный (0.10–0.25)",
-        "xgb_mean_abs_shap": 0.01708,
+        "xgb_mean_abs_shap": 0.0229,
         "train_mean": -0.0159,
         "holdout_mean": -0.0346
       },
@@ -7490,7 +7490,7 @@
         "ks_stat": 0.0905,
         "ks_pvalue": 5.91e-35,
         "severity": "Умеренный (0.10–0.25)",
-        "xgb_mean_abs_shap": 0.02788,
+        "xgb_mean_abs_shap": 0.03523,
         "train_mean": 0.021,
         "holdout_mean": 0.0206
       },
@@ -7501,7 +7501,7 @@
         "ks_stat": 0.1633,
         "ks_pvalue": 2.71e-113,
         "severity": "Умеренный (0.10–0.25)",
-        "xgb_mean_abs_shap": 0.0141,
+        "xgb_mean_abs_shap": 0.01892,
         "train_mean": -0.008,
         "holdout_mean": -0.2042
       },
@@ -7512,7 +7512,7 @@
         "ks_stat": 0.1291,
         "ks_pvalue": 1.01e-70,
         "severity": "Стабильный (<0.10)",
-        "xgb_mean_abs_shap": 0.0015,
+        "xgb_mean_abs_shap": 0.00291,
         "train_mean": 0.0213,
         "holdout_mean": 0.0212
       },
@@ -7523,7 +7523,7 @@
         "ks_stat": 0.1163,
         "ks_pvalue": 1.86e-57,
         "severity": "Стабильный (<0.10)",
-        "xgb_mean_abs_shap": 0.00075,
+        "xgb_mean_abs_shap": 0.00171,
         "train_mean": 0.0049,
         "holdout_mean": 0.0051
       },
@@ -7534,7 +7534,7 @@
         "ks_stat": 0.1156,
         "ks_pvalue": 8.24e-57,
         "severity": "Стабильный (<0.10)",
-        "xgb_mean_abs_shap": 0.00066,
+        "xgb_mean_abs_shap": 0.00164,
         "train_mean": 0.0025,
         "holdout_mean": -0.0054
       },
@@ -7545,7 +7545,7 @@
         "ks_stat": 0.0631,
         "ks_pvalue": 3.49e-17,
         "severity": "Стабильный (<0.10)",
-        "xgb_mean_abs_shap": 0.00134,
+        "xgb_mean_abs_shap": 0.00294,
         "train_mean": -0.0001,
         "holdout_mean": -0.0003
       },
@@ -7556,7 +7556,7 @@
         "ks_stat": 0.1084,
         "ks_pvalue": 5.67e-50,
         "severity": "Стабильный (<0.10)",
-        "xgb_mean_abs_shap": 0.00051,
+        "xgb_mean_abs_shap": 0.0014,
         "train_mean": 0.0009,
         "holdout_mean": -0.0078
       },
@@ -7567,7 +7567,7 @@
         "ks_stat": 0.1068,
         "ks_pvalue": 1.63e-48,
         "severity": "Стабильный (<0.10)",
-        "xgb_mean_abs_shap": 0.02326,
+        "xgb_mean_abs_shap": 0.02733,
         "train_mean": 0.0485,
         "holdout_mean": 0.0598
       },
@@ -7578,7 +7578,7 @@
         "ks_stat": 0.0663,
         "ks_pvalue": 6.27e-19,
         "severity": "Стабильный (<0.10)",
-        "xgb_mean_abs_shap": 0.00293,
+        "xgb_mean_abs_shap": 0.00257,
         "train_mean": 0.2514,
         "holdout_mean": -0.4555
       },
@@ -7589,7 +7589,7 @@
         "ks_stat": 0.0499,
         "ks_pvalue": 6.26e-11,
         "severity": "Стабильный (<0.10)",
-        "xgb_mean_abs_shap": 0.0031,
+        "xgb_mean_abs_shap": 0.00323,
         "train_mean": 0.747,
         "holdout_mean": 0.7395
       },
@@ -7600,7 +7600,7 @@
         "ks_stat": 0.0457,
         "ks_pvalue": 3.27e-09,
         "severity": "Стабильный (<0.10)",
-        "xgb_mean_abs_shap": 0.00069,
+        "xgb_mean_abs_shap": 0.00097,
         "train_mean": 4.0949,
         "holdout_mean": 2.5879
       },
@@ -7611,7 +7611,7 @@
         "ks_stat": 0.0487,
         "ks_pvalue": 2.15e-10,
         "severity": "Стабильный (<0.10)",
-        "xgb_mean_abs_shap": 0.0138,
+        "xgb_mean_abs_shap": 0.01381,
         "train_mean": 35.0956,
         "holdout_mean": 37.7088
       },
@@ -7622,7 +7622,7 @@
         "ks_stat": 0.0476,
         "ks_pvalue": 5.87e-10,
         "severity": "Стабильный (<0.10)",
-        "xgb_mean_abs_shap": 0.00314,
+        "xgb_mean_abs_shap": 0.00569,
         "train_mean": 35.9706,
         "holdout_mean": 37.7622
       },
@@ -7633,7 +7633,7 @@
         "ks_stat": 0.034,
         "ks_pvalue": 2.79e-05,
         "severity": "Стабильный (<0.10)",
-        "xgb_mean_abs_shap": 0.01971,
+        "xgb_mean_abs_shap": 0.01381,
         "train_mean": 0.18,
         "holdout_mean": 0.1801
       },
@@ -7644,7 +7644,7 @@
         "ks_stat": 0.0234,
         "ks_pvalue": 0.00986,
         "severity": "Стабильный (<0.10)",
-        "xgb_mean_abs_shap": 0.00088,
+        "xgb_mean_abs_shap": 0.00151,
         "train_mean": 0.8458,
         "holdout_mean": 0.8442
       },
@@ -7655,20 +7655,9 @@
         "ks_stat": 0.0478,
         "ks_pvalue": 4.75e-10,
         "severity": "Стабильный (<0.10)",
-        "xgb_mean_abs_shap": 0.01955,
+        "xgb_mean_abs_shap": 0.02222,
         "train_mean": 0.0208,
         "holdout_mean": 0.0208
-      },
-      {
-        "feature": "te_ORIGIN_HOUR",
-        "family": "OOF Target Encoding",
-        "psi": 0.0077,
-        "ks_stat": 0.0265,
-        "ks_pvalue": 0.00215,
-        "severity": "Стабильный (<0.10)",
-        "xgb_mean_abs_shap": 0.03724,
-        "train_mean": 0.1797,
-        "holdout_mean": 0.1797
       },
       {
         "feature": "dep_hour",
@@ -7677,9 +7666,20 @@
         "ks_stat": 0.0197,
         "ks_pvalue": 0.0468,
         "severity": "Стабильный (<0.10)",
-        "xgb_mean_abs_shap": 0.003,
+        "xgb_mean_abs_shap": 0.00137,
         "train_mean": 13.0906,
         "holdout_mean": 13.0749
+      },
+      {
+        "feature": "te_ORIGIN_HOUR",
+        "family": "OOF Target Encoding",
+        "psi": 0.0077,
+        "ks_stat": 0.0265,
+        "ks_pvalue": 0.00215,
+        "severity": "Стабильный (<0.10)",
+        "xgb_mean_abs_shap": 0.01968,
+        "train_mean": 0.1797,
+        "holdout_mean": 0.1797
       },
       {
         "feature": "arr_min_of_day",
@@ -7688,7 +7688,7 @@
         "ks_stat": 0.0283,
         "ks_pvalue": 0.000864,
         "severity": "Стабильный (<0.10)",
-        "xgb_mean_abs_shap": 0.01419,
+        "xgb_mean_abs_shap": 0.01588,
         "train_mean": 910.3276,
         "holdout_mean": 896.8387
       },
@@ -7699,7 +7699,7 @@
         "ks_stat": 0.0507,
         "ks_pvalue": 3.08e-11,
         "severity": "Стабильный (<0.10)",
-        "xgb_mean_abs_shap": 0.01599,
+        "xgb_mean_abs_shap": 0.01771,
         "train_mean": 0.1792,
         "holdout_mean": 0.1811
       },
@@ -7710,7 +7710,7 @@
         "ks_stat": 0.0205,
         "ks_pvalue": 0.0341,
         "severity": "Стабильный (<0.10)",
-        "xgb_mean_abs_shap": 0.08261,
+        "xgb_mean_abs_shap": 0.07364,
         "train_mean": 0.1795,
         "holdout_mean": 0.1798
       },
@@ -7721,7 +7721,7 @@
         "ks_stat": 0.0262,
         "ks_pvalue": 0.00256,
         "severity": "Стабильный (<0.10)",
-        "xgb_mean_abs_shap": 0.00837,
+        "xgb_mean_abs_shap": 0.00387,
         "train_mean": 19.8448,
         "holdout_mean": 20.4235
       },
@@ -7732,20 +7732,9 @@
         "ks_stat": 0.0286,
         "ks_pvalue": 0.000727,
         "severity": "Стабильный (<0.10)",
-        "xgb_mean_abs_shap": 0.00293,
+        "xgb_mean_abs_shap": 0.00324,
         "train_mean": -0.017,
         "holdout_mean": -0.0514
-      },
-      {
-        "feature": "DISTANCE",
-        "family": "Физика расписания и загрузка",
-        "psi": 0.0039,
-        "ks_stat": 0.0221,
-        "ks_pvalue": 0.0172,
-        "severity": "Стабильный (<0.10)",
-        "xgb_mean_abs_shap": 0.00448,
-        "train_mean": 822.0618,
-        "holdout_mean": 845.2168
       },
       {
         "feature": "te_AIRLINE_FLNUM",
@@ -7754,9 +7743,20 @@
         "ks_stat": 0.026,
         "ks_pvalue": 0.00289,
         "severity": "Стабильный (<0.10)",
-        "xgb_mean_abs_shap": 0.03569,
+        "xgb_mean_abs_shap": 0.03742,
         "train_mean": 0.1769,
         "holdout_mean": 0.1787
+      },
+      {
+        "feature": "DISTANCE",
+        "family": "Физика расписания и загрузка",
+        "psi": 0.0039,
+        "ks_stat": 0.0221,
+        "ks_pvalue": 0.0172,
+        "severity": "Стабильный (<0.10)",
+        "xgb_mean_abs_shap": 0.00355,
+        "train_mean": 822.0618,
+        "holdout_mean": 845.2168
       },
       {
         "feature": "dest_sched_arr_hour",
@@ -7765,7 +7765,7 @@
         "ks_stat": 0.0203,
         "ks_pvalue": 0.0363,
         "severity": "Стабильный (<0.10)",
-        "xgb_mean_abs_shap": 0.00057,
+        "xgb_mean_abs_shap": 0.00032,
         "train_mean": 3.1946,
         "holdout_mean": 3.1889
       },
@@ -7776,20 +7776,9 @@
         "ks_stat": 0.0193,
         "ks_pvalue": 0.0527,
         "severity": "Стабильный (<0.10)",
-        "xgb_mean_abs_shap": 0.00078,
+        "xgb_mean_abs_shap": 0.00268,
         "train_mean": 0.5856,
         "holdout_mean": 0.5757
-      },
-      {
-        "feature": "f_hour1_x_dow_sin1",
-        "family": "Календарь и сезонность",
-        "psi": 0.0028,
-        "ks_stat": 0.0155,
-        "ks_pvalue": 0.192,
-        "severity": "Стабильный (<0.10)",
-        "xgb_mean_abs_shap": 0.00398,
-        "train_mean": -0.0074,
-        "holdout_mean": -0.0005
       },
       {
         "feature": "dest_hour_load_ratio",
@@ -7798,9 +7787,20 @@
         "ks_stat": 0.0237,
         "ks_pvalue": 0.00847,
         "severity": "Стабильный (<0.10)",
-        "xgb_mean_abs_shap": 0.00093,
+        "xgb_mean_abs_shap": 0.00032,
         "train_mean": 1.2941,
         "holdout_mean": 1.305
+      },
+      {
+        "feature": "f_hour1_x_dow_sin1",
+        "family": "Календарь и сезонность",
+        "psi": 0.0028,
+        "ks_stat": 0.0155,
+        "ks_pvalue": 0.192,
+        "severity": "Стабильный (<0.10)",
+        "xgb_mean_abs_shap": 0.00502,
+        "train_mean": -0.0074,
+        "holdout_mean": -0.0005
       },
       {
         "feature": "dow",
@@ -7809,7 +7809,7 @@
         "ks_stat": 0.0221,
         "ks_pvalue": 0.0171,
         "severity": "Стабильный (<0.10)",
-        "xgb_mean_abs_shap": 0.00808,
+        "xgb_mean_abs_shap": 0.007,
         "train_mean": 3.9196,
         "holdout_mean": 3.9805
       },
@@ -7820,7 +7820,7 @@
         "ks_stat": 0.0116,
         "ks_pvalue": 0.534,
         "severity": "Стабильный (<0.10)",
-        "xgb_mean_abs_shap": 0.00106,
+        "xgb_mean_abs_shap": 0.00072,
         "train_mean": -0.0016,
         "holdout_mean": -0.0019
       },
@@ -7831,7 +7831,7 @@
         "ks_stat": 0.0143,
         "ks_pvalue": 0.274,
         "severity": "Стабильный (<0.10)",
-        "xgb_mean_abs_shap": 0.00099,
+        "xgb_mean_abs_shap": 0.00163,
         "train_mean": -6.1426,
         "holdout_mean": -6.1783
       },
@@ -7842,7 +7842,7 @@
         "ks_stat": 0.0082,
         "ks_pvalue": 0.897,
         "severity": "Стабильный (<0.10)",
-        "xgb_mean_abs_shap": 0.00172,
+        "xgb_mean_abs_shap": 0.00237,
         "train_mean": -0.1207,
         "holdout_mean": -0.1188
       }

@@ -48,10 +48,12 @@
 │   └── feature_metadata.json            # Список 75 признаков, категории, медианы, пороги
 ├── artifacts/                           # Логи экспериментов, Optuna, TimesFM 3.0, Holdout и Stage 4 JSON
 ├── figures/                             # Графики (eda/, stage3/, stage4/)
-└── presentation/                        # Презентация к защите
+└── presentation/
+    └── Flight_Delay_Prediction_Defense.pdf  # Итоговая презентация к защите (13 слайдов)
 ```
 
 ## Этап 4: Интерпретация, анализ ошибок и дрифт
+- **Презентация к защите:** [`presentation/Flight_Delay_Prediction_Defense.pdf`](presentation/Flight_Delay_Prediction_Defense.pdf)
 - **Ноутбук с визуализациями и пояснениями:** [`notebooks/03_Stage4_Interpretation.ipynb`](notebooks/03_Stage4_Interpretation.ipynb)
 - **Скрипт воспроизведения:** [`src/stage4/run_stage4_analysis.py`](src/stage4/run_stage4_analysis.py) → сохраняет [`artifacts/stage4_interpretation_results.json`](artifacts/stage4_interpretation_results.json) и 6 графиков в `figures/stage4/`
 - **Итоговый отчёт и сводный вывод по проекту:** [`reports/STAGE4_REPORT.md`](reports/STAGE4_REPORT.md)
