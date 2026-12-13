@@ -23,13 +23,17 @@
 ```text
 ├── notebooks/
 │   ├── 01_EDA.ipynb                     # EDA, утечки, сезонность, схема валидации
-│   └── 02_Stage3_Models.ipynb           # Эксперименты Этапа 3, TimesFM 3.0 и выбор модели
+│   ├── 02_Stage3_Models.ipynb           # Эксперименты Этапа 3, TimesFM 3.0 и выбор модели
+│   └── 03_Stage4_Interpretation.ipynb   # Этап 4: SHAP, LIME, сопоставление моделей, ошибки, срезы и дрифт
 ├── reports/
 │   ├── EDA_REPORT.md                    # Краткий отчёт по EDA
-│   └── STAGE3_REPORT.md                 # Краткий отчёт по Этапу 3
+│   ├── STAGE3_REPORT.md                 # Краткий отчёт по Этапу 3
+│   └── STAGE4_REPORT.md                 # Итоговый отчёт по Этапу 4 и сводный вывод по проекту
 ├── src/
 │   ├── prepare_data.py                  # Подготовка parquet из сырого CSV
 │   ├── stage3/                          # Эксперименты Этапа 3 (exp01–exp04)
+│   ├── stage4/                          # Анализ Этапа 4 (SHAP, LIME, ошибки, срезы, PSI/KS дрифт)
+│   │   └── run_stage4_analysis.py       # Расчёт метрик и генерация 6 графиков в figures/stage4/
 │   └── train_final_and_holdout.py       # Финальное обучение (<= 2023-05-31) и оценка на Holdout
 ├── models/                              # Обученные финальные модели + пакет Holdout для интерпретации
 │   ├── xgb_final.ubj                    # Основная нелинейная модель (SHAP / LIME)
@@ -42,15 +46,20 @@
 │   ├── holdout_eval_bundle.parquet      # 150 369 рейсов Holdout: метаданные + 75 фичей + прогнозы
 │   ├── train_background_sample.parquet  # 5 000 строк train (фон для LIME и дрифта PSI/KS)
 │   └── feature_metadata.json            # Список 75 признаков, категории, медианы, пороги
-├── artifacts/                           # Логи экспериментов, Optuna, TimesFM 3.0, Holdout-метрики
+├── artifacts/                           # Логи экспериментов, Optuna, TimesFM 3.0, Holdout и Stage 4 JSON
 ├── figures/                             # Графики (eda/, stage3/, stage4/)
 └── presentation/                        # Презентация к защите
 ```
 
 ## Этап 4: Интерпретация, анализ ошибок и дрифт
-> Готовые артефакты для аналитики лежат в `models/` (`holdout_eval_bundle.parquet`, `train_background_sample.parquet`, `xgb_final.ubj`, `logreg_final.joblib`) и `artifacts/stage4_holdout_metrics.json`.
->
-> *Раздел дополняется результатами SHAP, LIME, сопоставления моделей, анализа срезов/ошибок, диагностики сдвига данных и ссылкой на финальную презентацию.*
+- **Ноутбук с визуализациями и пояснениями:** [`notebooks/03_Stage4_Interpretation.ipynb`](notebooks/03_Stage4_Interpretation.ipynb)
+- **Скрипт воспроизведения:** [`src/stage4/run_stage4_analysis.py`](src/stage4/run_stage4_analysis.py) → сохраняет [`artifacts/stage4_interpretation_results.json`](artifacts/stage4_interpretation_results.json) и 6 графиков в `figures/stage4/`
+- **Итоговый отчёт и сводный вывод по проекту:** [`reports/STAGE4_REPORT.md`](reports/STAGE4_REPORT.md)
+- **Ключевые результаты:**
+  - Главные драйверы `XGBoost_Optuna_Tuned` по TreeSHAP (`20 000` рейсов Holdout): вспомогательные регрессоры `aux_delay_q82` и `aux_delay_huber` (**34.5%**), каузальные `D-1` лаги/отмены (**21.0%**), `OOF TE` (**10.3%**) и **Google TimesFM 3.0** (**10.0%**).
+  - Сопоставление с `LogReg_L2_Selected` (`Spearman ρ = 0.494`, локальная косинусная близость `0.570`): выявлена ловушка мультиколлинеарности `us_roll7_dr` (#1 в LogReg с отрицательным SHAP vs #12 в XGBoost) и преимущество XGBoost/ансамбля на спорных рейсах (`|ΔP| >= 0.10`).
+  - Локальные объяснения **SHAP + LIME** для 4 кейсов (`TP`, `TN`, `FP`, `FN`) согласованы по знаку на `11/12–12/12` признаков; анализ ошибок подтвердил лучшую калибровку `Ensemble_LOFO_PlattCalib` (**`ECE = 0.0134`** vs `0.0568` у `B0`) и рост `Recall` с `67.8%` на пограничных задержках (`15–29 мин`) до **`78.2%`** на сильных (`60–119 мин`).
+  - Ансамбль превосходит бейзлайн **во всех 15 авиакомпаниях**, всех тирах аэропортов и всех месяцах Holdout и автоматически адаптирует уровень прогноза при снижении задержек в августе 2023 (`29.8% → 21.7%`).
 
 ## Воспроизведение
 ```bash
@@ -58,4 +67,5 @@ pip install -r requirements.txt
 # Поместите flights_sample_3m.csv в data/
 python src/prepare_data.py
 python src/train_final_and_holdout.py
+python src/stage4/run_stage4_analysis.py
 ```
