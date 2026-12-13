@@ -1,10 +1,13 @@
 import os
+from pathlib import Path
 import polars as pl
 import numpy as np
 
-DATA_PATH = r"d:\Projects\CU ML project\flights_sample_3m.csv"
-OUT_DIR = r"d:\Projects\CU ML project\stage3_experiments"
-os.makedirs(OUT_DIR, exist_ok=True)
+ROOT_DIR = Path(__file__).resolve().parents[1]
+DATA_DIR = ROOT_DIR / "data"
+DATA_PATH = DATA_DIR / "flights_sample_3m.csv"
+OUT_DIR = DATA_DIR
+OUT_DIR.mkdir(parents=True, exist_ok=True)
 
 STATE_STD_TZ = {
     "ME": -5, "NH": -5, "VT": -5, "MA": -5, "RI": -5, "CT": -5, "NY": -5, "NJ": -5,
